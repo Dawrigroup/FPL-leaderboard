@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 12,
-  "last_updated": "2026-11-28T16:45:24.297123+00:00",
+  "last_updated": "2026-11-28T16:50:25.357347+00:00",
   "players": [
     {
       "rank": 1,
@@ -66,11 +66,11 @@
     },
     {
       "rank": 6,
-      "last_rank": 6,
-      "team_name": "soprano",
-      "manager_name": "Hamad F",
-      "team_id": 5655741,
-      "gw_points": 11,
+      "last_rank": 8,
+      "team_name": "Sultan",
+      "manager_name": "Sultan Adel",
+      "team_id": 8036192,
+      "gw_points": 22,
       "total_points": 657,
       "captain_name": "Haaland",
       "chip": "",
@@ -78,12 +78,12 @@
     },
     {
       "rank": 7,
-      "last_rank": 8,
-      "team_name": "Sultan",
-      "manager_name": "Sultan Adel",
-      "team_id": 8036192,
-      "gw_points": 20,
-      "total_points": 655,
+      "last_rank": 6,
+      "team_name": "soprano",
+      "manager_name": "Hamad F",
+      "team_id": 5655741,
+      "gw_points": 11,
+      "total_points": 657,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 10
@@ -124,7 +124,7 @@
       {
         "team_name": "Sultan",
         "manager_name": "Sultan Adel",
-        "points": 20
+        "points": 22
       },
       {
         "team_name": "Pushing's Team",
@@ -132,15 +132,15 @@
         "points": 18
       }
     ],
-    "average_score": 11.4,
+    "average_score": 11.7,
     "highest_score": 23,
     "lowest_score": 3,
     "derby": {
       "team_a": "Sultan",
       "team_b": "soprano",
-      "score_a": 655,
+      "score_a": 657,
       "score_b": 657,
-      "diff": 2
+      "diff": 0
     },
     "bench_king": {
       "team_name": "Sultan",
