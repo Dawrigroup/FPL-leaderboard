@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 12,
-  "last_updated": "2026-11-28T16:55:19.974785+00:00",
+  "last_updated": "2026-11-28T17:00:40.293834+00:00",
   "players": [
     {
       "rank": 1,
@@ -58,26 +58,14 @@
       "team_name": "Pushing's Team",
       "manager_name": "Pushing First place",
       "team_id": 12546,
-      "gw_points": 18,
-      "total_points": 677,
+      "gw_points": 17,
+      "total_points": 676,
       "captain_name": "N.Jackson",
       "chip": "",
       "yet_to_play": 8
     },
     {
       "rank": 6,
-      "last_rank": 8,
-      "team_name": "Sultan",
-      "manager_name": "Sultan Adel",
-      "team_id": 8036192,
-      "gw_points": 22,
-      "total_points": 657,
-      "captain_name": "Haaland",
-      "chip": "",
-      "yet_to_play": 9
-    },
-    {
-      "rank": 7,
       "last_rank": 6,
       "team_name": "soprano",
       "manager_name": "Hamad F",
@@ -86,7 +74,19 @@
       "total_points": 657,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 9
+      "yet_to_play": 8
+    },
+    {
+      "rank": 7,
+      "last_rank": 8,
+      "team_name": "Sultan",
+      "manager_name": "Sultan Adel",
+      "team_id": 8036192,
+      "gw_points": 21,
+      "total_points": 656,
+      "captain_name": "Haaland",
+      "chip": "",
+      "yet_to_play": 7
     },
     {
       "rank": 8,
@@ -110,7 +110,7 @@
       "total_points": 591,
       "captain_name": "Isak",
       "chip": "",
-      "yet_to_play": 10
+      "yet_to_play": 9
     }
   ],
   "gw_summary": {
@@ -124,23 +124,23 @@
       {
         "team_name": "Sultan",
         "manager_name": "Sultan Adel",
-        "points": 22
+        "points": 21
       },
       {
         "team_name": "Pushing's Team",
         "manager_name": "Pushing First place",
-        "points": 18
+        "points": 17
       }
     ],
-    "average_score": 11.7,
+    "average_score": 11.4,
     "highest_score": 23,
     "lowest_score": 3,
     "derby": {
       "team_a": "Sultan",
       "team_b": "soprano",
-      "score_a": 657,
+      "score_a": 656,
       "score_b": 657,
-      "diff": 0
+      "diff": 1
     },
     "bench_king": {
       "team_name": "RIP WATKINS",
