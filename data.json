@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 12,
-  "last_updated": "2026-11-29T14:25:20.168120+00:00",
+  "last_updated": "2026-11-29T14:30:31.984963+00:00",
   "players": [
     {
       "rank": 1,
@@ -10,8 +10,8 @@
       "team_name": "Omar",
       "manager_name": "Omar Alkholifey",
       "team_id": 58609,
-      "gw_points": 33,
-      "total_points": 756,
+      "gw_points": 41,
+      "total_points": 764,
       "captain_name": "De Cuyper",
       "chip": "",
       "yet_to_play": 6
@@ -22,8 +22,8 @@
       "team_name": "Eyad",
       "manager_name": "eyad Fares",
       "team_id": 7300406,
-      "gw_points": 18,
-      "total_points": 724,
+      "gw_points": 29,
+      "total_points": 735,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 7
@@ -34,8 +34,8 @@
       "team_name": "Doku the goat",
       "manager_name": "Doku Is the best winger",
       "team_id": 4359394,
-      "gw_points": 10,
-      "total_points": 697,
+      "gw_points": 18,
+      "total_points": 705,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 8
@@ -46,8 +46,8 @@
       "team_name": "Isco FC",
       "manager_name": "Abdulkarim Alkholifey",
       "team_id": 379699,
-      "gw_points": 28,
-      "total_points": 697,
+      "gw_points": 36,
+      "total_points": 705,
       "captain_name": "De Cuyper",
       "chip": "",
       "yet_to_play": 6
@@ -58,8 +58,8 @@
       "team_name": "Pushing's Team",
       "manager_name": "Pushing First place",
       "team_id": 12546,
-      "gw_points": 25,
-      "total_points": 684,
+      "gw_points": 33,
+      "total_points": 692,
       "captain_name": "N.Jackson",
       "chip": "",
       "yet_to_play": 7
@@ -70,8 +70,8 @@
       "team_name": "soprano",
       "manager_name": "Hamad F",
       "team_id": 5655741,
-      "gw_points": 18,
-      "total_points": 664,
+      "gw_points": 26,
+      "total_points": 672,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 7
@@ -106,8 +106,8 @@
       "team_name": "man fc",
       "manager_name": "Abdulkareem Msep",
       "team_id": 8272581,
-      "gw_points": 11,
-      "total_points": 599,
+      "gw_points": 19,
+      "total_points": 607,
       "captain_name": "Isak",
       "chip": "",
       "yet_to_play": 8
@@ -119,33 +119,33 @@
       {
         "team_name": "Omar",
         "manager_name": "Omar Alkholifey",
-        "points": 33
+        "points": 41
       },
       {
         "team_name": "Isco FC",
         "manager_name": "Abdulkarim Alkholifey",
-        "points": 28
+        "points": 36
       },
       {
         "team_name": "Pushing's Team",
         "manager_name": "Pushing First place",
-        "points": 25
+        "points": 33
       }
     ],
-    "average_score": 20.4,
-    "highest_score": 33,
-    "lowest_score": 10,
+    "average_score": 27.0,
+    "highest_score": 41,
+    "lowest_score": 16,
     "derby": {
       "team_a": "Doku the goat",
       "team_b": "Isco FC",
-      "score_a": 697,
-      "score_b": 697,
+      "score_a": 705,
+      "score_b": 705,
       "diff": 0
     },
     "bench_king": {
       "team_name": "Doku the goat",
       "manager_name": "Doku Is the best winger",
-      "bench_points": 8
+      "bench_points": 11
     },
     "worst_captain": {
       "team_name": "Eyad",
