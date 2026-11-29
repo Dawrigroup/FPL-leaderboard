@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 12,
-  "last_updated": "2026-11-29T13:15:28.654261+00:00",
+  "last_updated": "2026-11-29T13:20:23.222018+00:00",
   "players": [
     {
       "rank": 1,
@@ -10,8 +10,8 @@
       "team_name": "Omar",
       "manager_name": "Omar Alkholifey",
       "team_id": 58609,
-      "gw_points": 26,
-      "total_points": 749,
+      "gw_points": 27,
+      "total_points": 750,
       "captain_name": "De Cuyper",
       "chip": "",
       "yet_to_play": 7
@@ -22,8 +22,8 @@
       "team_name": "Eyad",
       "manager_name": "eyad Fares",
       "team_id": 7300406,
-      "gw_points": 13,
-      "total_points": 719,
+      "gw_points": 14,
+      "total_points": 720,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 8
@@ -46,8 +46,8 @@
       "team_name": "Isco FC",
       "manager_name": "Abdulkarim Alkholifey",
       "team_id": 379699,
-      "gw_points": 19,
-      "total_points": 688,
+      "gw_points": 21,
+      "total_points": 690,
       "captain_name": "De Cuyper",
       "chip": "",
       "yet_to_play": 8
@@ -94,8 +94,8 @@
       "team_name": "RIP WATKINS",
       "manager_name": "A A",
       "team_id": 6669538,
-      "gw_points": 11,
-      "total_points": 651,
+      "gw_points": 12,
+      "total_points": 652,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 8
@@ -106,8 +106,8 @@
       "team_name": "man fc",
       "manager_name": "Abdulkareem Msep",
       "team_id": 8272581,
-      "gw_points": 5,
-      "total_points": 593,
+      "gw_points": 7,
+      "total_points": 595,
       "captain_name": "Isak",
       "chip": "",
       "yet_to_play": 9
@@ -119,7 +119,7 @@
       {
         "team_name": "Omar",
         "manager_name": "Omar Alkholifey",
-        "points": 26
+        "points": 27
       },
       {
         "team_name": "Sultan",
@@ -127,14 +127,14 @@
         "points": 23
       },
       {
-        "team_name": "Pushing's Team",
-        "manager_name": "Pushing First place",
+        "team_name": "Isco FC",
+        "manager_name": "Abdulkarim Alkholifey",
         "points": 21
       }
     ],
-    "average_score": 15.2,
-    "highest_score": 26,
-    "lowest_score": 5,
+    "average_score": 16.0,
+    "highest_score": 27,
+    "lowest_score": 6,
     "derby": {
       "team_a": "Sultan",
       "team_b": "soprano",
