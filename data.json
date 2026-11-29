@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 12,
-  "last_updated": "2026-11-29T17:35:27.687110+00:00",
+  "last_updated": "2026-11-29T17:40:24.812959+00:00",
   "players": [
     {
       "rank": 1,
@@ -22,8 +22,8 @@
       "team_name": "Eyad",
       "manager_name": "eyad Fares",
       "team_id": 7300406,
-      "gw_points": 53,
-      "total_points": 759,
+      "gw_points": 52,
+      "total_points": 758,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 3
@@ -34,8 +34,8 @@
       "team_name": "Doku the goat",
       "manager_name": "Doku Is the best winger",
       "team_id": 4359394,
-      "gw_points": 43,
-      "total_points": 730,
+      "gw_points": 42,
+      "total_points": 729,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 4
@@ -106,8 +106,8 @@
       "team_name": "man fc",
       "manager_name": "Abdulkareem Msep",
       "team_id": 8272581,
-      "gw_points": 33,
-      "total_points": 621,
+      "gw_points": 31,
+      "total_points": 619,
       "captain_name": "Isak",
       "chip": "",
       "yet_to_play": 4
@@ -124,7 +124,7 @@
       {
         "team_name": "Eyad",
         "manager_name": "eyad Fares",
-        "points": 53
+        "points": 52
       },
       {
         "team_name": "soprano",
@@ -132,9 +132,9 @@
         "points": 52
       }
     ],
-    "average_score": 45.9,
+    "average_score": 45.4,
     "highest_score": 61,
-    "lowest_score": 33,
+    "lowest_score": 31,
     "derby": {
       "team_a": "RIP WATKINS",
       "team_b": "Sultan",
