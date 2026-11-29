@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 12,
-  "last_updated": "2026-11-29T15:55:20.799318+00:00",
+  "last_updated": "2026-11-29T16:00:39.859167+00:00",
   "players": [
     {
       "rank": 1,
@@ -10,8 +10,8 @@
       "team_name": "Omar",
       "manager_name": "Omar Alkholifey",
       "team_id": 58609,
-      "gw_points": 54,
-      "total_points": 777,
+      "gw_points": 53,
+      "total_points": 776,
       "captain_name": "De Cuyper",
       "chip": "",
       "yet_to_play": 6
@@ -22,8 +22,8 @@
       "team_name": "Eyad",
       "manager_name": "eyad Fares",
       "team_id": 7300406,
-      "gw_points": 35,
-      "total_points": 741,
+      "gw_points": 36,
+      "total_points": 742,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 7
@@ -46,8 +46,8 @@
       "team_name": "Doku the goat",
       "manager_name": "Doku Is the best winger",
       "team_id": 4359394,
-      "gw_points": 27,
-      "total_points": 714,
+      "gw_points": 26,
+      "total_points": 713,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 8
@@ -70,8 +70,8 @@
       "team_name": "soprano",
       "manager_name": "Hamad F",
       "team_id": 5655741,
-      "gw_points": 37,
-      "total_points": 683,
+      "gw_points": 36,
+      "total_points": 682,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 7
@@ -119,7 +119,7 @@
       {
         "team_name": "Omar",
         "manager_name": "Omar Alkholifey",
-        "points": 54
+        "points": 53
       },
       {
         "team_name": "Isco FC",
@@ -132,20 +132,20 @@
         "points": 37
       }
     ],
-    "average_score": 34.2,
-    "highest_score": 54,
+    "average_score": 34.0,
+    "highest_score": 53,
     "lowest_score": 21,
     "derby": {
-      "team_a": "Doku the goat",
-      "team_b": "Isco FC",
-      "score_a": 714,
-      "score_b": 715,
-      "diff": 1
+      "team_a": "RIP WATKINS",
+      "team_b": "Sultan",
+      "score_a": 661,
+      "score_b": 663,
+      "diff": 2
     },
     "bench_king": {
       "team_name": "Doku the goat",
       "manager_name": "Doku Is the best winger",
-      "bench_points": 23
+      "bench_points": 19
     },
     "worst_captain": {
       "team_name": "Eyad",
