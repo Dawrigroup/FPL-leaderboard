@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 12,
-  "last_updated": "2026-11-30T10:15:24.869421+00:00",
+  "last_updated": "2026-11-30T10:20:26.110456+00:00",
   "players": [
     {
       "rank": 1,
@@ -34,8 +34,8 @@
       "team_name": "Doku the goat",
       "manager_name": "Doku Is the best winger",
       "team_id": 4359394,
-      "gw_points": 45,
-      "total_points": 732,
+      "gw_points": 55,
+      "total_points": 742,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 0
@@ -58,8 +58,8 @@
       "team_name": "Pushing's Team",
       "manager_name": "Pushing First place",
       "team_id": 12546,
-      "gw_points": 46,
-      "total_points": 705,
+      "gw_points": 47,
+      "total_points": 706,
       "captain_name": "N.Jackson",
       "chip": "",
       "yet_to_play": 0
@@ -82,8 +82,8 @@
       "team_name": "Sultan",
       "manager_name": "Sultan Adel",
       "team_id": 8036192,
-      "gw_points": 45,
-      "total_points": 680,
+      "gw_points": 46,
+      "total_points": 681,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 0
@@ -127,20 +127,20 @@
         "points": 56
       },
       {
-        "team_name": "soprano",
-        "manager_name": "Hamad F",
-        "points": 54
+        "team_name": "Doku the goat",
+        "manager_name": "Doku Is the best winger",
+        "points": 55
       }
     ],
-    "average_score": 47.4,
+    "average_score": 48.8,
     "highest_score": 62,
     "lowest_score": 34,
     "derby": {
       "team_a": "RIP WATKINS",
       "team_b": "Sultan",
       "score_a": 679,
-      "score_b": 680,
-      "diff": 1
+      "score_b": 681,
+      "diff": 2
     },
     "bench_king": {
       "team_name": "Doku the goat",
