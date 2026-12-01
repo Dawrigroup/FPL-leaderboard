@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 13,
-  "last_updated": "2026-12-01T20:00:39.537956+00:00",
+  "last_updated": "2026-12-01T20:05:22.158843+00:00",
   "players": [
     {
       "rank": 1,
@@ -143,9 +143,9 @@
       "diff": 2
     },
     "bench_king": {
-      "team_name": "Omar",
-      "manager_name": "Omar Alkholifey",
-      "bench_points": 0
+      "team_name": "Sultan",
+      "manager_name": "Sultan Adel",
+      "bench_points": 2
     },
     "worst_captain": {
       "team_name": "Omar",
