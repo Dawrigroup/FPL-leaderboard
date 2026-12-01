@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 12,
-  "last_updated": "2026-12-01T08:10:27.297029+00:00",
+  "last_updated": "2026-12-01T08:15:46.925432+00:00",
   "players": [
     {
       "rank": 1,
@@ -35,10 +35,7 @@
       "manager_name": "Doku Is the best winger",
       "team_id": 4359394,
       "gw_points": 55,
-      "total_points": 742,
-      "captain_name": "Haaland",
-      "chip": "",
-      "yet_to_play": 0
+      "total_points": 742
     },
     {
       "rank": 4,
