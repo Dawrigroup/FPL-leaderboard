@@ -1,8 +1,8 @@
 {
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
-  "current_gw": 12,
-  "last_updated": "2026-12-01T18:55:22.180856+00:00",
+  "current_gw": 13,
+  "last_updated": "2026-12-01T19:05:24.143899+00:00",
   "players": [
     {
       "rank": 1,
@@ -12,9 +12,9 @@
       "team_id": 58609,
       "gw_points": 62,
       "total_points": 785,
-      "captain_name": "De Cuyper",
+      "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 0
+      "yet_to_play": 11
     },
     {
       "rank": 2,
@@ -26,7 +26,7 @@
       "total_points": 762,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 0
+      "yet_to_play": 11
     },
     {
       "rank": 3,
@@ -38,7 +38,7 @@
       "total_points": 742,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 0
+      "yet_to_play": 11
     },
     {
       "rank": 4,
@@ -48,9 +48,9 @@
       "team_id": 379699,
       "gw_points": 46,
       "total_points": 715,
-      "captain_name": "De Cuyper",
+      "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 0
+      "yet_to_play": 11
     },
     {
       "rank": 5,
@@ -62,7 +62,7 @@
       "total_points": 706,
       "captain_name": "N.Jackson",
       "chip": "",
-      "yet_to_play": 0
+      "yet_to_play": 11
     },
     {
       "rank": 6,
@@ -74,7 +74,7 @@
       "total_points": 700,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 0
+      "yet_to_play": 11
     },
     {
       "rank": 7,
@@ -86,7 +86,7 @@
       "total_points": 681,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 0
+      "yet_to_play": 11
     },
     {
       "rank": 8,
@@ -98,7 +98,7 @@
       "total_points": 679,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 0
+      "yet_to_play": 11
     },
     {
       "rank": 9,
@@ -110,11 +110,11 @@
       "total_points": 622,
       "captain_name": "Isak",
       "chip": "",
-      "yet_to_play": 0
+      "yet_to_play": 11
     }
   ],
   "gw_summary": {
-    "gw": 12,
+    "gw": 13,
     "top_scorers": [
       {
         "team_name": "Omar",
@@ -145,21 +145,21 @@
     "bench_king": {
       "team_name": "Omar",
       "manager_name": "Omar Alkholifey",
-      "bench_points": 14
+      "bench_points": 0
     },
     "worst_captain": {
       "team_name": "Omar",
       "manager_name": "Omar Alkholifey",
-      "captain_id": 115,
-      "captain_name": "De Cuyper",
-      "captain_points": 2
+      "captain_id": 411,
+      "captain_name": "Haaland",
+      "captain_points": 0
     },
     "best_differential_captain": {
       "team_name": "Pushing's Team",
       "manager_name": "Pushing First place",
       "captain_id": 166,
       "captain_name": "N.Jackson",
-      "captain_points": 2
+      "captain_points": 0
     }
   }
 }
