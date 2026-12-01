@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 13,
-  "last_updated": "2026-12-01T19:10:25.917949+00:00",
+  "last_updated": "2026-12-01T19:15:27.206371+00:00",
   "players": [
     {
       "rank": 1,
@@ -78,7 +78,7 @@
     },
     {
       "rank": 7,
-      "last_rank": 8,
+      "last_rank": 7,
       "team_name": "Sultan",
       "manager_name": "Sultan Adel",
       "team_id": 8036192,
@@ -90,7 +90,7 @@
     },
     {
       "rank": 8,
-      "last_rank": 7,
+      "last_rank": 8,
       "team_name": "RIP WATKINS",
       "manager_name": "A A",
       "team_id": 6669538,
