@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 13,
-  "last_updated": "2026-12-02T21:15:29.952809+00:00",
+  "last_updated": "2026-12-02T21:20:25.947210+00:00",
   "players": [
     {
       "rank": 1,
@@ -82,8 +82,8 @@
       "team_name": "Sultan",
       "manager_name": "Sultan Adel",
       "team_id": 8036192,
-      "gw_points": 27,
-      "total_points": 708,
+      "gw_points": 28,
+      "total_points": 709,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
@@ -132,15 +132,15 @@
         "points": 32
       }
     ],
-    "average_score": 27.0,
+    "average_score": 27.1,
     "highest_score": 42,
     "lowest_score": 18,
     "derby": {
       "team_a": "RIP WATKINS",
       "team_b": "Sultan",
       "score_a": 704,
-      "score_b": 708,
-      "diff": 4
+      "score_b": 709,
+      "diff": 5
     },
     "bench_king": {
       "team_name": "Sultan",
