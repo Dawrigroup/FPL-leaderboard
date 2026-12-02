@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 13,
-  "last_updated": "2026-12-02T21:10:26.323829+00:00",
+  "last_updated": "2026-12-02T21:15:29.952809+00:00",
   "players": [
     {
       "rank": 1,
@@ -34,8 +34,8 @@
       "team_name": "Doku the goat",
       "manager_name": "Doku Is the best winger",
       "team_id": 4359394,
-      "gw_points": 24,
-      "total_points": 766,
+      "gw_points": 23,
+      "total_points": 765,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
@@ -82,8 +82,8 @@
       "team_name": "Sultan",
       "manager_name": "Sultan Adel",
       "team_id": 8036192,
-      "gw_points": 26,
-      "total_points": 707,
+      "gw_points": 27,
+      "total_points": 708,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
@@ -94,8 +94,8 @@
       "team_name": "RIP WATKINS",
       "manager_name": "A A",
       "team_id": 6669538,
-      "gw_points": 26,
-      "total_points": 705,
+      "gw_points": 25,
+      "total_points": 704,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
@@ -132,15 +132,15 @@
         "points": 32
       }
     ],
-    "average_score": 27.1,
+    "average_score": 27.0,
     "highest_score": 42,
     "lowest_score": 18,
     "derby": {
       "team_a": "RIP WATKINS",
       "team_b": "Sultan",
-      "score_a": 705,
-      "score_b": 707,
-      "diff": 2
+      "score_a": 704,
+      "score_b": 708,
+      "diff": 4
     },
     "bench_king": {
       "team_name": "Sultan",
