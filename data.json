@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 13,
-  "last_updated": "2026-12-02T22:00:46.614420+00:00",
+  "last_updated": "2026-12-02T22:05:25.709176+00:00",
   "players": [
     {
       "rank": 1,
@@ -34,8 +34,8 @@
       "team_name": "Isco FC",
       "manager_name": "Abdulkarim Alkholifey",
       "team_id": 379699,
-      "gw_points": 74,
-      "total_points": 789,
+      "gw_points": 73,
+      "total_points": 788,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 8
@@ -94,8 +94,8 @@
       "team_name": "Sultan",
       "manager_name": "Sultan Adel",
       "team_id": 8036192,
-      "gw_points": 46,
-      "total_points": 727,
+      "gw_points": 50,
+      "total_points": 731,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 7
@@ -106,8 +106,8 @@
       "team_name": "man fc",
       "manager_name": "Abdulkareem Msep",
       "team_id": 8272581,
-      "gw_points": 43,
-      "total_points": 665,
+      "gw_points": 36,
+      "total_points": 658,
       "captain_name": "Isak",
       "chip": "",
       "yet_to_play": 8
@@ -119,7 +119,7 @@
       {
         "team_name": "Isco FC",
         "manager_name": "Abdulkarim Alkholifey",
-        "points": 74
+        "points": 73
       },
       {
         "team_name": "RIP WATKINS",
@@ -129,23 +129,23 @@
       {
         "team_name": "Sultan",
         "manager_name": "Sultan Adel",
-        "points": 46
+        "points": 50
       }
     ],
-    "average_score": 44.4,
-    "highest_score": 74,
+    "average_score": 44.0,
+    "highest_score": 73,
     "lowest_score": 31,
     "derby": {
-      "team_a": "soprano",
-      "team_b": "Pushing's Team",
-      "score_a": 741,
-      "score_b": 742,
+      "team_a": "Sultan",
+      "team_b": "RIP WATKINS",
+      "score_a": 731,
+      "score_b": 732,
       "diff": 1
     },
     "bench_king": {
       "team_name": "Doku the goat",
       "manager_name": "Doku Is the best winger",
-      "bench_points": 23
+      "bench_points": 19
     },
     "worst_captain": {
       "team_name": "Pushing's Team",
