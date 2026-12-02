@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 13,
-  "last_updated": "2026-12-02T22:10:27.193384+00:00",
+  "last_updated": "2026-12-02T22:15:28.914082+00:00",
   "players": [
     {
       "rank": 1,
@@ -14,7 +14,7 @@
       "total_points": 829,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 3
+      "yet_to_play": 1
     },
     {
       "rank": 2,
@@ -26,7 +26,7 @@
       "total_points": 793,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 5
+      "yet_to_play": 3
     },
     {
       "rank": 3,
@@ -38,7 +38,7 @@
       "total_points": 788,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 2
+      "yet_to_play": 0
     },
     {
       "rank": 4,
@@ -50,7 +50,7 @@
       "total_points": 774,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 4
+      "yet_to_play": 1
     },
     {
       "rank": 5,
@@ -62,7 +62,7 @@
       "total_points": 742,
       "captain_name": "N.Jackson",
       "chip": "",
-      "yet_to_play": 2
+      "yet_to_play": 0
     },
     {
       "rank": 6,
@@ -74,22 +74,10 @@
       "total_points": 741,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 4
+      "yet_to_play": 2
     },
     {
       "rank": 7,
-      "last_rank": 8,
-      "team_name": "RIP WATKINS",
-      "manager_name": "A A",
-      "team_id": 6669538,
-      "gw_points": 53,
-      "total_points": 732,
-      "captain_name": "Haaland",
-      "chip": "",
-      "yet_to_play": 3
-    },
-    {
-      "rank": 8,
       "last_rank": 7,
       "team_name": "Sultan",
       "manager_name": "Sultan Adel",
@@ -98,7 +86,19 @@
       "total_points": 731,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 3
+      "yet_to_play": 0
+    },
+    {
+      "rank": 8,
+      "last_rank": 8,
+      "team_name": "RIP WATKINS",
+      "manager_name": "A A",
+      "team_id": 6669538,
+      "gw_points": 52,
+      "total_points": 731,
+      "captain_name": "Haaland",
+      "chip": "",
+      "yet_to_play": 0
     },
     {
       "rank": 9,
@@ -110,7 +110,7 @@
       "total_points": 658,
       "captain_name": "Isak",
       "chip": "",
-      "yet_to_play": 3
+      "yet_to_play": 0
     }
   ],
   "gw_summary": {
@@ -124,7 +124,7 @@
       {
         "team_name": "RIP WATKINS",
         "manager_name": "A A",
-        "points": 53
+        "points": 52
       },
       {
         "team_name": "Sultan",
@@ -132,15 +132,15 @@
         "points": 50
       }
     ],
-    "average_score": 44.0,
+    "average_score": 43.9,
     "highest_score": 73,
     "lowest_score": 31,
     "derby": {
       "team_a": "Sultan",
       "team_b": "RIP WATKINS",
       "score_a": 731,
-      "score_b": 732,
-      "diff": 1
+      "score_b": 731,
+      "diff": 0
     },
     "bench_king": {
       "team_name": "Doku the goat",
