@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 13,
-  "last_updated": "2026-12-03T21:15:27.723773+00:00",
+  "last_updated": "2026-12-03T21:20:30.415450+00:00",
   "players": [
     {
       "rank": 1,
@@ -10,8 +10,8 @@
       "team_name": "Omar",
       "manager_name": "Omar Alkholifey",
       "team_id": 58609,
-      "gw_points": 48,
-      "total_points": 833,
+      "gw_points": 49,
+      "total_points": 834,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 1
@@ -22,8 +22,8 @@
       "team_name": "Eyad",
       "manager_name": "eyad Fares",
       "team_id": 7300406,
-      "gw_points": 33,
-      "total_points": 795,
+      "gw_points": 34,
+      "total_points": 796,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 3
@@ -46,14 +46,26 @@
       "team_name": "Doku the goat",
       "manager_name": "Doku Is the best winger",
       "team_id": 4359394,
-      "gw_points": 32,
-      "total_points": 774,
+      "gw_points": 33,
+      "total_points": 775,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 1
     },
     {
       "rank": 5,
+      "last_rank": 6,
+      "team_name": "soprano",
+      "manager_name": "Hamad F",
+      "team_id": 5655741,
+      "gw_points": 43,
+      "total_points": 743,
+      "captain_name": "Haaland",
+      "chip": "",
+      "yet_to_play": 2
+    },
+    {
+      "rank": 6,
       "last_rank": 5,
       "team_name": "Pushing's Team",
       "manager_name": "Pushing First place",
@@ -63,18 +75,6 @@
       "captain_name": "N.Jackson",
       "chip": "",
       "yet_to_play": 0
-    },
-    {
-      "rank": 6,
-      "last_rank": 6,
-      "team_name": "soprano",
-      "manager_name": "Hamad F",
-      "team_id": 5655741,
-      "gw_points": 42,
-      "total_points": 742,
-      "captain_name": "Haaland",
-      "chip": "",
-      "yet_to_play": 2
     },
     {
       "rank": 7,
@@ -132,15 +132,15 @@
         "points": 51
       }
     ],
-    "average_score": 44.7,
+    "average_score": 45.1,
     "highest_score": 73,
-    "lowest_score": 32,
+    "lowest_score": 33,
     "derby": {
       "team_a": "Pushing's Team",
       "team_b": "soprano",
       "score_a": 742,
-      "score_b": 742,
-      "diff": 0
+      "score_b": 743,
+      "diff": 1
     },
     "bench_king": {
       "team_name": "Doku the goat",
