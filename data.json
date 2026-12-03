@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 13,
-  "last_updated": "2026-12-03T20:10:27.101442+00:00",
+  "last_updated": "2026-12-03T20:15:27.672548+00:00",
   "players": [
     {
       "rank": 1,
@@ -22,8 +22,8 @@
       "team_name": "Eyad",
       "manager_name": "eyad Fares",
       "team_id": 7300406,
-      "gw_points": 33,
-      "total_points": 795,
+      "gw_points": 32,
+      "total_points": 794,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 3
@@ -54,18 +54,6 @@
     },
     {
       "rank": 5,
-      "last_rank": 6,
-      "team_name": "soprano",
-      "manager_name": "Hamad F",
-      "team_id": 5655741,
-      "gw_points": 43,
-      "total_points": 743,
-      "captain_name": "Haaland",
-      "chip": "",
-      "yet_to_play": 2
-    },
-    {
-      "rank": 6,
       "last_rank": 5,
       "team_name": "Pushing's Team",
       "manager_name": "Pushing First place",
@@ -75,6 +63,18 @@
       "captain_name": "N.Jackson",
       "chip": "",
       "yet_to_play": 0
+    },
+    {
+      "rank": 6,
+      "last_rank": 6,
+      "team_name": "soprano",
+      "manager_name": "Hamad F",
+      "team_id": 5655741,
+      "gw_points": 42,
+      "total_points": 742,
+      "captain_name": "Haaland",
+      "chip": "",
+      "yet_to_play": 2
     },
     {
       "rank": 7,
@@ -132,15 +132,15 @@
         "points": 51
       }
     ],
-    "average_score": 44.8,
+    "average_score": 44.6,
     "highest_score": 73,
     "lowest_score": 32,
     "derby": {
       "team_a": "Pushing's Team",
       "team_b": "soprano",
       "score_a": 742,
-      "score_b": 743,
-      "diff": 1
+      "score_b": 742,
+      "diff": 0
     },
     "bench_king": {
       "team_name": "Doku the goat",
