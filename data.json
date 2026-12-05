@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 14,
-  "last_updated": "2026-12-05T18:10:24.591412+00:00",
+  "last_updated": "2026-12-05T18:15:27.674332+00:00",
   "players": [
     {
       "rank": 1,
@@ -10,8 +10,8 @@
       "team_name": "Omar",
       "manager_name": "Omar Alkholifey",
       "team_id": 58609,
-      "gw_points": 33,
-      "total_points": 873,
+      "gw_points": 34,
+      "total_points": 874,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 4
@@ -94,8 +94,8 @@
       "team_name": "RIP WATKINS",
       "manager_name": "A A",
       "team_id": 6669538,
-      "gw_points": 18,
-      "total_points": 748,
+      "gw_points": 17,
+      "total_points": 747,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 7
@@ -124,7 +124,7 @@
       {
         "team_name": "Omar",
         "manager_name": "Omar Alkholifey",
-        "points": 33
+        "points": 34
       },
       {
         "team_name": "Isco FC",
