@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 14,
-  "last_updated": "2026-12-05T12:45:28.769080+00:00",
+  "last_updated": "2026-12-05T12:50:28.214655+00:00",
   "players": [
     {
       "rank": 1,
@@ -82,8 +82,8 @@
       "team_name": "Sultan",
       "manager_name": "Sultan Adel",
       "team_id": 8036192,
-      "gw_points": 1,
-      "total_points": 741,
+      "gw_points": 4,
+      "total_points": 744,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
@@ -117,6 +117,11 @@
     "gw": 14,
     "top_scorers": [
       {
+        "team_name": "Sultan",
+        "manager_name": "Sultan Adel",
+        "points": 4
+      },
+      {
         "team_name": "Omar",
         "manager_name": "Omar Alkholifey",
         "points": 2
@@ -125,15 +130,10 @@
         "team_name": "Eyad",
         "manager_name": "eyad Fares",
         "points": 2
-      },
-      {
-        "team_name": "Doku the goat",
-        "manager_name": "Doku Is the best winger",
-        "points": 2
       }
     ],
-    "average_score": 1.8,
-    "highest_score": 2,
+    "average_score": 2.1,
+    "highest_score": 4,
     "lowest_score": 1,
     "derby": {
       "team_a": "Doku the goat",
