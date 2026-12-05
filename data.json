@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 14,
-  "last_updated": "2026-12-05T13:00:39.963766+00:00",
+  "last_updated": "2026-12-05T13:05:22.901526+00:00",
   "players": [
     {
       "rank": 1,
@@ -46,8 +46,8 @@
       "team_name": "Doku the goat",
       "manager_name": "Doku Is the best winger",
       "team_id": 4359394,
-      "gw_points": 2,
-      "total_points": 787,
+      "gw_points": 1,
+      "total_points": 786,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
@@ -94,8 +94,8 @@
       "team_name": "RIP WATKINS",
       "manager_name": "A A",
       "team_id": 6669538,
-      "gw_points": 2,
-      "total_points": 732,
+      "gw_points": 1,
+      "total_points": 731,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
@@ -132,7 +132,7 @@
         "points": 3
       }
     ],
-    "average_score": 2.8,
+    "average_score": 2.6,
     "highest_score": 6,
     "lowest_score": 1,
     "derby": {
