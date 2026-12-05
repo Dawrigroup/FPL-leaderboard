@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 14,
-  "last_updated": "2026-12-05T17:55:20.574427+00:00",
+  "last_updated": "2026-12-05T18:00:36.263671+00:00",
   "players": [
     {
       "rank": 1,
@@ -10,8 +10,8 @@
       "team_name": "Omar",
       "manager_name": "Omar Alkholifey",
       "team_id": 58609,
-      "gw_points": 28,
-      "total_points": 868,
+      "gw_points": 30,
+      "total_points": 870,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 4
@@ -34,8 +34,8 @@
       "team_name": "Isco FC",
       "manager_name": "Abdulkarim Alkholifey",
       "team_id": 379699,
-      "gw_points": 26,
-      "total_points": 811,
+      "gw_points": 27,
+      "total_points": 812,
       "captain_name": "Haaland",
       "chip": "BB",
       "yet_to_play": 3
@@ -58,8 +58,8 @@
       "team_name": "Sultan",
       "manager_name": "Sultan Adel",
       "team_id": 8036192,
-      "gw_points": 46,
-      "total_points": 786,
+      "gw_points": 48,
+      "total_points": 788,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 7
@@ -119,28 +119,28 @@
       {
         "team_name": "Sultan",
         "manager_name": "Sultan Adel",
-        "points": 46
+        "points": 48
       },
       {
         "team_name": "Omar",
         "manager_name": "Omar Alkholifey",
-        "points": 28
+        "points": 30
       },
       {
-        "team_name": "Pushing's Team",
-        "manager_name": "Pushing First place",
+        "team_name": "Isco FC",
+        "manager_name": "Abdulkarim Alkholifey",
         "points": 27
       }
     ],
-    "average_score": 22.0,
-    "highest_score": 46,
+    "average_score": 22.6,
+    "highest_score": 48,
     "lowest_score": 11,
     "derby": {
-      "team_a": "Isco FC",
-      "team_b": "Eyad",
-      "score_a": 811,
+      "team_a": "Eyad",
+      "team_b": "Isco FC",
+      "score_a": 812,
       "score_b": 812,
-      "diff": 1
+      "diff": 0
     },
     "bench_king": {
       "team_name": "soprano",
