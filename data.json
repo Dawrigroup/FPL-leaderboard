@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 14,
-  "last_updated": "2026-12-05T16:35:20.943090+00:00",
+  "last_updated": "2026-12-05T16:45:26.713884+00:00",
   "players": [
     {
       "rank": 1,
@@ -10,8 +10,8 @@
       "team_name": "Omar",
       "manager_name": "Omar Alkholifey",
       "team_id": 58609,
-      "gw_points": 20,
-      "total_points": 860,
+      "gw_points": 19,
+      "total_points": 859,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 9
@@ -34,8 +34,8 @@
       "team_name": "Isco FC",
       "manager_name": "Abdulkarim Alkholifey",
       "team_id": 379699,
-      "gw_points": 16,
-      "total_points": 801,
+      "gw_points": 17,
+      "total_points": 802,
       "captain_name": "Haaland",
       "chip": "BB",
       "yet_to_play": 9
@@ -58,8 +58,8 @@
       "team_name": "Pushing's Team",
       "manager_name": "Pushing First place",
       "team_id": 12546,
-      "gw_points": 19,
-      "total_points": 768,
+      "gw_points": 18,
+      "total_points": 767,
       "captain_name": "N.Jackson",
       "chip": "",
       "yet_to_play": 10
@@ -70,8 +70,8 @@
       "team_name": "Sultan",
       "manager_name": "Sultan Adel",
       "team_id": 8036192,
-      "gw_points": 23,
-      "total_points": 763,
+      "gw_points": 24,
+      "total_points": 764,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 10
@@ -119,27 +119,27 @@
       {
         "team_name": "Sultan",
         "manager_name": "Sultan Adel",
-        "points": 23
+        "points": 24
       },
       {
         "team_name": "Omar",
         "manager_name": "Omar Alkholifey",
-        "points": 20
+        "points": 19
       },
       {
         "team_name": "Pushing's Team",
         "manager_name": "Pushing First place",
-        "points": 19
+        "points": 18
       }
     ],
     "average_score": 14.9,
-    "highest_score": 23,
+    "highest_score": 24,
     "lowest_score": 8,
     "derby": {
-      "team_a": "soprano",
-      "team_b": "Sultan",
-      "score_a": 760,
-      "score_b": 763,
+      "team_a": "Sultan",
+      "team_b": "Pushing's Team",
+      "score_a": 764,
+      "score_b": 767,
       "diff": 3
     },
     "bench_king": {
