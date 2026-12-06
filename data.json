@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 14,
-  "last_updated": "2026-12-06T17:55:21.380203+00:00",
+  "last_updated": "2026-12-06T18:00:40.315549+00:00",
   "players": [
     {
       "rank": 1,
@@ -22,8 +22,8 @@
       "team_name": "Eyad",
       "manager_name": "eyad Fares",
       "team_id": 7300406,
-      "gw_points": 47,
-      "total_points": 845,
+      "gw_points": 48,
+      "total_points": 846,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 3
@@ -94,8 +94,8 @@
       "team_name": "soprano",
       "manager_name": "Hamad F",
       "team_id": 5655741,
-      "gw_points": 38,
-      "total_points": 783,
+      "gw_points": 39,
+      "total_points": 784,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 1
@@ -132,15 +132,15 @@
         "points": 55
       }
     ],
-    "average_score": 50.4,
+    "average_score": 50.7,
     "highest_score": 71,
-    "lowest_score": 38,
+    "lowest_score": 39,
     "derby": {
       "team_a": "soprano",
       "team_b": "RIP WATKINS",
-      "score_a": 783,
+      "score_a": 784,
       "score_b": 785,
-      "diff": 2
+      "diff": 1
     },
     "bench_king": {
       "team_name": "soprano",
