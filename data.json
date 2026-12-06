@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 14,
-  "last_updated": "2026-12-06T15:55:20.617759+00:00",
+  "last_updated": "2026-12-06T16:00:37.922798+00:00",
   "players": [
     {
       "rank": 1,
@@ -22,11 +22,11 @@
       "team_name": "Isco FC",
       "manager_name": "Abdulkarim Alkholifey",
       "team_id": 379699,
-      "gw_points": 57,
-      "total_points": 842,
+      "gw_points": 56,
+      "total_points": 841,
       "captain_name": "Haaland",
       "chip": "BB",
-      "yet_to_play": 1
+      "yet_to_play": 0
     },
     {
       "rank": 3,
@@ -86,7 +86,7 @@
       "total_points": 783,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 3
+      "yet_to_play": 1
     },
     {
       "rank": 8,
@@ -106,11 +106,11 @@
       "team_name": "man fc",
       "manager_name": "Abdulkareem Msep",
       "team_id": 8272581,
-      "gw_points": 35,
-      "total_points": 698,
+      "gw_points": 34,
+      "total_points": 697,
       "captain_name": "Tavernier",
       "chip": "",
-      "yet_to_play": 4
+      "yet_to_play": 3
     }
   ],
   "gw_summary": {
@@ -124,7 +124,7 @@
       {
         "team_name": "Isco FC",
         "manager_name": "Abdulkarim Alkholifey",
-        "points": 57
+        "points": 56
       },
       {
         "team_name": "RIP WATKINS",
@@ -132,7 +132,7 @@
         "points": 53
       }
     ],
-    "average_score": 46.0,
+    "average_score": 45.8,
     "highest_score": 69,
     "lowest_score": 33,
     "derby": {
