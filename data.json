@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 14,
-  "last_updated": "2026-12-06T18:05:20.527589+00:00",
+  "last_updated": "2026-12-06T18:10:25.591907+00:00",
   "players": [
     {
       "rank": 1,
@@ -46,8 +46,8 @@
       "team_name": "Doku the goat",
       "manager_name": "Doku Is the best winger",
       "team_id": 4359394,
-      "gw_points": 39,
-      "total_points": 824,
+      "gw_points": 41,
+      "total_points": 826,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 3
@@ -106,8 +106,8 @@
       "team_name": "man fc",
       "manager_name": "Abdulkareem Msep",
       "team_id": 8272581,
-      "gw_points": 46,
-      "total_points": 709,
+      "gw_points": 47,
+      "total_points": 710,
       "captain_name": "Tavernier",
       "chip": "",
       "yet_to_play": 3
@@ -132,7 +132,7 @@
         "points": 55
       }
     ],
-    "average_score": 50.7,
+    "average_score": 51.0,
     "highest_score": 71,
     "lowest_score": 39,
     "derby": {
