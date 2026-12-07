@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 14,
-  "last_updated": "2026-12-07T10:05:23.445581+00:00",
+  "last_updated": "2026-12-07T10:10:27.513222+00:00",
   "players": [
     {
       "rank": 1,
@@ -58,8 +58,8 @@
       "team_name": "Sultan",
       "manager_name": "Sultan Adel",
       "team_id": 8036192,
-      "gw_points": 71,
-      "total_points": 811,
+      "gw_points": 72,
+      "total_points": 812,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 0
@@ -82,8 +82,8 @@
       "team_name": "RIP WATKINS",
       "manager_name": "A A",
       "team_id": 6669538,
-      "gw_points": 55,
-      "total_points": 785,
+      "gw_points": 63,
+      "total_points": 793,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 0
@@ -119,28 +119,28 @@
       {
         "team_name": "Sultan",
         "manager_name": "Sultan Adel",
-        "points": 71
+        "points": 72
+      },
+      {
+        "team_name": "RIP WATKINS",
+        "manager_name": "A A",
+        "points": 63
       },
       {
         "team_name": "Isco FC",
         "manager_name": "Abdulkarim Alkholifey",
         "points": 58
-      },
-      {
-        "team_name": "RIP WATKINS",
-        "manager_name": "A A",
-        "points": 55
       }
     ],
-    "average_score": 51.2,
-    "highest_score": 71,
+    "average_score": 52.2,
+    "highest_score": 72,
     "lowest_score": 39,
     "derby": {
-      "team_a": "soprano",
-      "team_b": "RIP WATKINS",
-      "score_a": 784,
-      "score_b": 785,
-      "diff": 1
+      "team_a": "Isco FC",
+      "team_b": "Eyad",
+      "score_a": 843,
+      "score_b": 846,
+      "diff": 3
     },
     "bench_king": {
       "team_name": "Isco FC",
