@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 15,
-  "last_updated": "2026-12-12T19:30:31.263967+00:00",
+  "last_updated": "2026-12-12T19:35:21.190176+00:00",
   "players": [
     {
       "rank": 1,
@@ -34,8 +34,8 @@
       "team_name": "Doku the goat",
       "manager_name": "Doku Is the best winger",
       "team_id": 4359394,
-      "gw_points": 32,
-      "total_points": 858,
+      "gw_points": 33,
+      "total_points": 859,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
@@ -82,8 +82,8 @@
       "team_name": "RIP WATKINS",
       "manager_name": "A A",
       "team_id": 6669538,
-      "gw_points": 32,
-      "total_points": 825,
+      "gw_points": 33,
+      "total_points": 826,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 10
@@ -119,12 +119,12 @@
       {
         "team_name": "Doku the goat",
         "manager_name": "Doku Is the best winger",
-        "points": 32
+        "points": 33
       },
       {
         "team_name": "RIP WATKINS",
         "manager_name": "A A",
-        "points": 32
+        "points": 33
       },
       {
         "team_name": "Pushing's Team",
@@ -132,15 +132,15 @@
         "points": 30
       }
     ],
-    "average_score": 24.2,
-    "highest_score": 32,
+    "average_score": 24.4,
+    "highest_score": 33,
     "lowest_score": 13,
     "derby": {
       "team_a": "Isco FC",
       "team_b": "Doku the goat",
       "score_a": 856,
-      "score_b": 858,
-      "diff": 2
+      "score_b": 859,
+      "diff": 3
     },
     "bench_king": {
       "team_name": "Eyad",
