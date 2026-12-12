@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 15,
-  "last_updated": "2026-12-12T15:20:24.445332+00:00",
+  "last_updated": "2026-12-12T15:25:18.614460+00:00",
   "players": [
     {
       "rank": 1,
@@ -22,8 +22,8 @@
       "team_name": "Eyad",
       "manager_name": "eyad Fares",
       "team_id": 7300406,
-      "gw_points": 1,
-      "total_points": 847,
+      "gw_points": 4,
+      "total_points": 850,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
@@ -106,8 +106,8 @@
       "team_name": "man fc",
       "manager_name": "Abdulkareem Msep",
       "team_id": 8272581,
-      "gw_points": 3,
-      "total_points": 703,
+      "gw_points": 6,
+      "total_points": 706,
       "captain_name": "Cunha",
       "chip": "",
       "yet_to_play": 11
@@ -119,28 +119,28 @@
       {
         "team_name": "man fc",
         "manager_name": "Abdulkareem Msep",
-        "points": 3
+        "points": 6
+      },
+      {
+        "team_name": "Eyad",
+        "manager_name": "eyad Fares",
+        "points": 4
       },
       {
         "team_name": "Isco FC",
         "manager_name": "Abdulkarim Alkholifey",
         "points": 2
-      },
-      {
-        "team_name": "Pushing's Team",
-        "manager_name": "Pushing First place",
-        "points": 2
       }
     ],
-    "average_score": 1.2,
-    "highest_score": 3,
+    "average_score": 1.9,
+    "highest_score": 6,
     "lowest_score": 0,
     "derby": {
       "team_a": "Isco FC",
       "team_b": "Eyad",
       "score_a": 845,
-      "score_b": 847,
-      "diff": 2
+      "score_b": 850,
+      "diff": 5
     },
     "bench_king": {
       "team_name": "Doku the goat",
