@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 15,
-  "last_updated": "2026-12-12T15:30:32.838276+00:00",
+  "last_updated": "2026-12-12T15:35:19.242374+00:00",
   "players": [
     {
       "rank": 1,
@@ -22,8 +22,8 @@
       "team_name": "Eyad",
       "manager_name": "eyad Fares",
       "team_id": 7300406,
-      "gw_points": 4,
-      "total_points": 850,
+      "gw_points": 2,
+      "total_points": 848,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
@@ -34,8 +34,8 @@
       "team_name": "Isco FC",
       "manager_name": "Abdulkarim Alkholifey",
       "team_id": 379699,
-      "gw_points": 5,
-      "total_points": 848,
+      "gw_points": 3,
+      "total_points": 846,
       "captain_name": "B.Fernandes",
       "chip": "FT",
       "yet_to_play": 11
@@ -70,8 +70,8 @@
       "team_name": "Pushing's Team",
       "manager_name": "Pushing First place",
       "team_id": 12546,
-      "gw_points": 5,
-      "total_points": 805,
+      "gw_points": 3,
+      "total_points": 803,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
@@ -94,8 +94,8 @@
       "team_name": "soprano",
       "manager_name": "Hamad F",
       "team_id": 5655741,
-      "gw_points": 4,
-      "total_points": 788,
+      "gw_points": 2,
+      "total_points": 786,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
@@ -106,8 +106,8 @@
       "team_name": "man fc",
       "manager_name": "Abdulkareem Msep",
       "team_id": 8272581,
-      "gw_points": 9,
-      "total_points": 709,
+      "gw_points": 5,
+      "total_points": 705,
       "captain_name": "Cunha",
       "chip": "",
       "yet_to_play": 11
@@ -119,27 +119,27 @@
       {
         "team_name": "man fc",
         "manager_name": "Abdulkareem Msep",
-        "points": 9
+        "points": 5
       },
       {
         "team_name": "Isco FC",
         "manager_name": "Abdulkarim Alkholifey",
-        "points": 5
+        "points": 3
       },
       {
         "team_name": "Pushing's Team",
         "manager_name": "Pushing First place",
-        "points": 5
+        "points": 3
       }
     ],
-    "average_score": 3.2,
-    "highest_score": 9,
+    "average_score": 1.9,
+    "highest_score": 5,
     "lowest_score": 0,
     "derby": {
       "team_a": "Isco FC",
       "team_b": "Eyad",
-      "score_a": 848,
-      "score_b": 850,
+      "score_a": 846,
+      "score_b": 848,
       "diff": 2
     },
     "bench_king": {
