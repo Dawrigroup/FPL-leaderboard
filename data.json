@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 15,
-  "last_updated": "2026-12-13T15:00:40.018224+00:00",
+  "last_updated": "2026-12-13T15:05:20.732594+00:00",
   "players": [
     {
       "rank": 1,
@@ -94,8 +94,8 @@
       "team_name": "soprano",
       "manager_name": "Hamad F",
       "team_id": 5655741,
-      "gw_points": 45,
-      "total_points": 829,
+      "gw_points": 46,
+      "total_points": 830,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 8
@@ -119,7 +119,7 @@
       {
         "team_name": "soprano",
         "manager_name": "Hamad F",
-        "points": 45
+        "points": 46
       },
       {
         "team_name": "RIP WATKINS",
@@ -132,8 +132,8 @@
         "points": 43
       }
     ],
-    "average_score": 35.8,
-    "highest_score": 45,
+    "average_score": 35.9,
+    "highest_score": 46,
     "lowest_score": 20,
     "derby": {
       "team_a": "Doku the goat",
