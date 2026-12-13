@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 15,
-  "last_updated": "2026-12-13T18:10:25.189031+00:00",
+  "last_updated": "2026-12-13T18:15:25.164043+00:00",
   "players": [
     {
       "rank": 1,
@@ -22,8 +22,8 @@
       "team_name": "Eyad",
       "manager_name": "eyad Fares",
       "team_id": 7300406,
-      "gw_points": 56,
-      "total_points": 902,
+      "gw_points": 59,
+      "total_points": 905,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 4
@@ -34,8 +34,8 @@
       "team_name": "Doku the goat",
       "manager_name": "Doku Is the best winger",
       "team_id": 4359394,
-      "gw_points": 62,
-      "total_points": 888,
+      "gw_points": 65,
+      "total_points": 891,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 2
@@ -58,8 +58,8 @@
       "team_name": "Sultan",
       "manager_name": "Sultan Adel",
       "team_id": 8036192,
-      "gw_points": 55,
-      "total_points": 867,
+      "gw_points": 58,
+      "total_points": 870,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 4
@@ -70,8 +70,8 @@
       "team_name": "RIP WATKINS",
       "manager_name": "A A",
       "team_id": 6669538,
-      "gw_points": 68,
-      "total_points": 861,
+      "gw_points": 71,
+      "total_points": 864,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 1
@@ -82,8 +82,8 @@
       "team_name": "Pushing's Team",
       "manager_name": "Pushing First place",
       "team_id": 12546,
-      "gw_points": 60,
-      "total_points": 860,
+      "gw_points": 63,
+      "total_points": 863,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 2
@@ -94,8 +94,8 @@
       "team_name": "soprano",
       "manager_name": "Hamad F",
       "team_id": 5655741,
-      "gw_points": 60,
-      "total_points": 844,
+      "gw_points": 63,
+      "total_points": 847,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 4
@@ -119,27 +119,27 @@
       {
         "team_name": "RIP WATKINS",
         "manager_name": "A A",
-        "points": 68
+        "points": 71
       },
       {
         "team_name": "Doku the goat",
         "manager_name": "Doku Is the best winger",
-        "points": 62
+        "points": 65
       },
       {
         "team_name": "Pushing's Team",
         "manager_name": "Pushing First place",
-        "points": 60
+        "points": 63
       }
     ],
-    "average_score": 50.2,
-    "highest_score": 68,
+    "average_score": 52.2,
+    "highest_score": 71,
     "lowest_score": 26,
     "derby": {
       "team_a": "Pushing's Team",
       "team_b": "RIP WATKINS",
-      "score_a": 860,
-      "score_b": 861,
+      "score_a": 863,
+      "score_b": 864,
       "diff": 1
     },
     "bench_king": {
