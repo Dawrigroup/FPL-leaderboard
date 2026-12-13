@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 15,
-  "last_updated": "2026-12-13T20:25:26.090205+00:00",
+  "last_updated": "2026-12-13T20:30:51.685582+00:00",
   "players": [
     {
       "rank": 1,
@@ -47,10 +47,7 @@
       "manager_name": "Abdulkarim Alkholifey",
       "team_id": 379699,
       "gw_points": 49,
-      "total_points": 892,
-      "captain_name": "B.Fernandes",
-      "chip": "FT",
-      "yet_to_play": 2
+      "total_points": 892
     },
     {
       "rank": 5,
@@ -155,11 +152,11 @@
       "captain_points": 0
     },
     "best_differential_captain": {
-      "team_name": "Isco FC",
-      "manager_name": "Abdulkarim Alkholifey",
-      "captain_id": 426,
-      "captain_name": "B.Fernandes",
-      "captain_points": 2
+      "team_name": "man fc",
+      "manager_name": "Abdulkareem Msep",
+      "captain_id": 428,
+      "captain_name": "Cunha",
+      "captain_points": 0
     }
   }
 }
