@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 15,
-  "last_updated": "2026-12-13T15:25:20.125298+00:00",
+  "last_updated": "2026-12-13T15:30:32.042795+00:00",
   "players": [
     {
       "rank": 1,
@@ -34,8 +34,8 @@
       "team_name": "Isco FC",
       "manager_name": "Abdulkarim Alkholifey",
       "team_id": 379699,
-      "gw_points": 40,
-      "total_points": 883,
+      "gw_points": 42,
+      "total_points": 885,
       "captain_name": "B.Fernandes",
       "chip": "FT",
       "yet_to_play": 8
@@ -66,24 +66,24 @@
     },
     {
       "rank": 6,
-      "last_rank": 6,
-      "team_name": "Pushing's Team",
-      "manager_name": "Pushing First place",
-      "team_id": 12546,
-      "gw_points": 56,
-      "total_points": 856,
+      "last_rank": 7,
+      "team_name": "RIP WATKINS",
+      "manager_name": "A A",
+      "team_id": 6669538,
+      "gw_points": 65,
+      "total_points": 858,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 7
     },
     {
       "rank": 7,
-      "last_rank": 7,
-      "team_name": "RIP WATKINS",
-      "manager_name": "A A",
-      "team_id": 6669538,
-      "gw_points": 61,
-      "total_points": 854,
+      "last_rank": 6,
+      "team_name": "Pushing's Team",
+      "manager_name": "Pushing First place",
+      "team_id": 12546,
+      "gw_points": 56,
+      "total_points": 856,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 7
@@ -106,8 +106,8 @@
       "team_name": "man fc",
       "manager_name": "Abdulkareem Msep",
       "team_id": 8272581,
-      "gw_points": 36,
-      "total_points": 736,
+      "gw_points": 38,
+      "total_points": 738,
       "captain_name": "Cunha",
       "chip": "",
       "yet_to_play": 7
@@ -119,7 +119,7 @@
       {
         "team_name": "RIP WATKINS",
         "manager_name": "A A",
-        "points": 61
+        "points": 65
       },
       {
         "team_name": "Pushing's Team",
@@ -132,15 +132,15 @@
         "points": 54
       }
     ],
-    "average_score": 48.0,
-    "highest_score": 61,
-    "lowest_score": 36,
+    "average_score": 48.9,
+    "highest_score": 65,
+    "lowest_score": 38,
     "derby": {
       "team_a": "RIP WATKINS",
-      "team_b": "Pushing's Team",
-      "score_a": 854,
-      "score_b": 856,
-      "diff": 2
+      "team_b": "Sultan",
+      "score_a": 858,
+      "score_b": 859,
+      "diff": 1
     },
     "bench_king": {
       "team_name": "soprano",
