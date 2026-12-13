@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 15,
-  "last_updated": "2026-12-13T20:55:40.255322+00:00",
+  "last_updated": "2026-12-13T21:00:35.807924+00:00",
   "players": [
     {
       "rank": 1,
@@ -10,11 +10,11 @@
       "team_name": "Omar",
       "manager_name": "Omar Alkholifey",
       "team_id": 58609,
-      "gw_points": 48,
-      "total_points": 937,
+      "gw_points": 49,
+      "total_points": 938,
       "captain_name": "Haaland",
       "chip": "FT",
-      "yet_to_play": 3
+      "yet_to_play": 1
     },
     {
       "rank": 2,
@@ -46,8 +46,11 @@
       "team_name": "Isco FC",
       "manager_name": "Abdulkarim Alkholifey",
       "team_id": 379699,
-      "gw_points": 49,
-      "total_points": 892
+      "gw_points": 51,
+      "total_points": 894,
+      "captain_name": "B.Fernandes",
+      "chip": "FT",
+      "yet_to_play": 0
     },
     {
       "rank": 5,
@@ -55,11 +58,11 @@
       "team_name": "Sultan",
       "manager_name": "Sultan Adel",
       "team_id": 8036192,
-      "gw_points": 70,
-      "total_points": 882,
+      "gw_points": 71,
+      "total_points": 883,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 3
+      "yet_to_play": 1
     },
     {
       "rank": 6,
@@ -107,7 +110,7 @@
       "total_points": 726,
       "captain_name": "Cunha",
       "chip": "",
-      "yet_to_play": 2
+      "yet_to_play": 1
     }
   ],
   "gw_summary": {
@@ -121,7 +124,7 @@
       {
         "team_name": "Sultan",
         "manager_name": "Sultan Adel",
-        "points": 70
+        "points": 71
       },
       {
         "team_name": "Doku the goat",
@@ -129,7 +132,7 @@
         "points": 69
       }
     ],
-    "average_score": 59.3,
+    "average_score": 59.8,
     "highest_score": 75,
     "lowest_score": 26,
     "derby": {
@@ -152,11 +155,11 @@
       "captain_points": 0
     },
     "best_differential_captain": {
-      "team_name": "man fc",
-      "manager_name": "Abdulkareem Msep",
-      "captain_id": 428,
-      "captain_name": "Cunha",
-      "captain_points": 0
+      "team_name": "Isco FC",
+      "manager_name": "Abdulkarim Alkholifey",
+      "captain_id": 426,
+      "captain_name": "B.Fernandes",
+      "captain_points": 3
     }
   }
 }
