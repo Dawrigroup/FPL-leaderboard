@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 15,
-  "last_updated": "2026-12-14T20:10:25.216207+00:00",
+  "last_updated": "2026-12-14T20:15:27.699109+00:00",
   "players": [
     {
       "rank": 1,
@@ -22,8 +22,8 @@
       "team_name": "Eyad",
       "manager_name": "eyad Fares",
       "team_id": 7300406,
-      "gw_points": 65,
-      "total_points": 911,
+      "gw_points": 63,
+      "total_points": 909,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 3
@@ -34,8 +34,8 @@
       "team_name": "Doku the goat",
       "manager_name": "Doku Is the best winger",
       "team_id": 4359394,
-      "gw_points": 70,
-      "total_points": 896,
+      "gw_points": 68,
+      "total_points": 894,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 1
@@ -94,8 +94,8 @@
       "team_name": "soprano",
       "manager_name": "Hamad F",
       "team_id": 5655741,
-      "gw_points": 69,
-      "total_points": 853,
+      "gw_points": 67,
+      "total_points": 851,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 3
@@ -129,18 +129,18 @@
       {
         "team_name": "Doku the goat",
         "manager_name": "Doku Is the best winger",
-        "points": 70
+        "points": 68
       }
     ],
-    "average_score": 60.4,
+    "average_score": 59.8,
     "highest_score": 75,
     "lowest_score": 26,
     "derby": {
-      "team_a": "Pushing's Team",
-      "team_b": "RIP WATKINS",
-      "score_a": 867,
-      "score_b": 868,
-      "diff": 1
+      "team_a": "Doku the goat",
+      "team_b": "Isco FC",
+      "score_a": 894,
+      "score_b": 894,
+      "diff": 0
     },
     "bench_king": {
       "team_name": "Eyad",
