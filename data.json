@@ -1,8 +1,8 @@
 {
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
-  "current_gw": 15,
-  "last_updated": "2026-12-19T11:05:25.154919+00:00",
+  "current_gw": 16,
+  "last_updated": "2026-12-19T11:35:30.187481+00:00",
   "players": [
     {
       "rank": 1,
@@ -13,8 +13,8 @@
       "gw_points": 52,
       "total_points": 941,
       "captain_name": "Haaland",
-      "chip": "FT",
-      "yet_to_play": 0
+      "chip": "",
+      "yet_to_play": 11
     },
     {
       "rank": 2,
@@ -26,7 +26,7 @@
       "total_points": 919,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 0
+      "yet_to_play": 11
     },
     {
       "rank": 3,
@@ -38,7 +38,7 @@
       "total_points": 904,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 0
+      "yet_to_play": 11
     },
     {
       "rank": 4,
@@ -48,9 +48,9 @@
       "team_id": 379699,
       "gw_points": 51,
       "total_points": 894,
-      "captain_name": "B.Fernandes",
-      "chip": "FT",
-      "yet_to_play": 0
+      "captain_name": "Haaland",
+      "chip": "",
+      "yet_to_play": 11
     },
     {
       "rank": 5,
@@ -62,7 +62,7 @@
       "total_points": 893,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 0
+      "yet_to_play": 11
     },
     {
       "rank": 6,
@@ -72,9 +72,9 @@
       "team_id": 6669538,
       "gw_points": 75,
       "total_points": 868,
-      "captain_name": "Haaland",
+      "captain_name": "Barry",
       "chip": "",
-      "yet_to_play": 0
+      "yet_to_play": 11
     },
     {
       "rank": 7,
@@ -86,7 +86,7 @@
       "total_points": 868,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 0
+      "yet_to_play": 11
     },
     {
       "rank": 8,
@@ -98,7 +98,7 @@
       "total_points": 859,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 0
+      "yet_to_play": 11
     },
     {
       "rank": 9,
@@ -108,13 +108,13 @@
       "team_id": 8272581,
       "gw_points": 34,
       "total_points": 734,
-      "captain_name": "Cunha",
+      "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 0
+      "yet_to_play": 11
     }
   ],
   "gw_summary": {
-    "gw": 15,
+    "gw": 16,
     "top_scorers": [
       {
         "team_name": "Sultan",
@@ -143,23 +143,23 @@
       "diff": 0
     },
     "bench_king": {
-      "team_name": "soprano",
-      "manager_name": "Hamad F",
-      "bench_points": 17
+      "team_name": "Omar",
+      "manager_name": "Omar Alkholifey",
+      "bench_points": 0
     },
     "worst_captain": {
-      "team_name": "man fc",
-      "manager_name": "Abdulkarim  SAY MY NAME",
-      "captain_id": 428,
-      "captain_name": "Cunha",
+      "team_name": "Omar",
+      "manager_name": "Omar Alkholifey",
+      "captain_id": 411,
+      "captain_name": "Haaland",
       "captain_points": 0
     },
     "best_differential_captain": {
-      "team_name": "Isco FC",
-      "manager_name": "Abdulkarim Alkholifey",
-      "captain_id": 426,
-      "captain_name": "B.Fernandes",
-      "captain_points": 3
+      "team_name": "RIP WATKINS",
+      "manager_name": "A A",
+      "captain_id": 249,
+      "captain_name": "Barry",
+      "captain_points": 0
     }
   }
 }
