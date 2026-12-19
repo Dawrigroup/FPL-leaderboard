@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 16,
-  "last_updated": "2026-12-19T16:50:31.331910+00:00",
+  "last_updated": "2026-12-19T16:55:23.706506+00:00",
   "players": [
     {
       "rank": 1,
@@ -10,11 +10,11 @@
       "team_name": "Omar",
       "manager_name": "Omar Alkholifey",
       "team_id": 58609,
-      "gw_points": 51,
-      "total_points": 992,
+      "gw_points": 52,
+      "total_points": 993,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 11
+      "yet_to_play": 8
     },
     {
       "rank": 2,
@@ -26,7 +26,7 @@
       "total_points": 954,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 11
+      "yet_to_play": 10
     },
     {
       "rank": 3,
@@ -38,7 +38,7 @@
       "total_points": 953,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 11
+      "yet_to_play": 9
     },
     {
       "rank": 4,
@@ -50,7 +50,7 @@
       "total_points": 936,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 11
+      "yet_to_play": 10
     },
     {
       "rank": 5,
@@ -58,8 +58,8 @@
       "team_name": "Sultan",
       "manager_name": "Sultan Adel",
       "team_id": 8036192,
-      "gw_points": 31,
-      "total_points": 924,
+      "gw_points": 32,
+      "total_points": 925,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
@@ -74,7 +74,7 @@
       "total_points": 915,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 10
+      "yet_to_play": 9
     },
     {
       "rank": 7,
@@ -86,7 +86,7 @@
       "total_points": 895,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 11
+      "yet_to_play": 8
     },
     {
       "rank": 7,
@@ -98,7 +98,7 @@
       "total_points": 895,
       "captain_name": "Barry",
       "chip": "",
-      "yet_to_play": 11
+      "yet_to_play": 9
     },
     {
       "rank": 9,
@@ -110,7 +110,7 @@
       "total_points": 777,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 10
+      "yet_to_play": 8
     }
   ],
   "gw_summary": {
@@ -129,10 +129,10 @@
       {
         "team_name": "Omar",
         "manager_name": "Omar Alkholifey",
-        "points": 51
+        "points": 52
       }
     ],
-    "average_score": 41.9,
+    "average_score": 42.1,
     "highest_score": 59,
     "lowest_score": 31,
     "derby": {
