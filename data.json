@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 16,
-  "last_updated": "2026-12-19T16:20:47.983448+00:00",
+  "last_updated": "2026-12-19T16:25:25.161666+00:00",
   "players": [
     {
       "rank": 1,
@@ -10,32 +10,32 @@
       "team_name": "Omar",
       "manager_name": "Omar Alkholifey",
       "team_id": 58609,
-      "gw_points": 42,
-      "total_points": 983,
+      "gw_points": 48,
+      "total_points": 989,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
     },
     {
       "rank": 2,
-      "last_rank": 2,
-      "team_name": "Eyad",
-      "manager_name": "eyad Fares",
-      "team_id": 7300406,
-      "gw_points": 20,
-      "total_points": 939,
+      "last_rank": 4,
+      "team_name": "Isco FC",
+      "manager_name": "Abdulkarim Alkholifey",
+      "team_id": 379699,
+      "gw_points": 54,
+      "total_points": 948,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
     },
     {
       "rank": 3,
-      "last_rank": 4,
-      "team_name": "Isco FC",
-      "manager_name": "Abdulkarim Alkholifey",
-      "team_id": 379699,
-      "gw_points": 37,
-      "total_points": 931,
+      "last_rank": 2,
+      "team_name": "Eyad",
+      "manager_name": "eyad Fares",
+      "team_id": 7300406,
+      "gw_points": 25,
+      "total_points": 944,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
@@ -46,8 +46,8 @@
       "team_name": "Doku the goat",
       "manager_name": "Doku Is the best winger",
       "team_id": 4359394,
-      "gw_points": 20,
-      "total_points": 924,
+      "gw_points": 22,
+      "total_points": 926,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
@@ -58,8 +58,8 @@
       "team_name": "Sultan",
       "manager_name": "Sultan Adel",
       "team_id": 8036192,
-      "gw_points": 17,
-      "total_points": 910,
+      "gw_points": 18,
+      "total_points": 911,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
@@ -78,6 +78,18 @@
     },
     {
       "rank": 7,
+      "last_rank": 6,
+      "team_name": "RIP WATKINS",
+      "manager_name": "A A",
+      "team_id": 6669538,
+      "gw_points": 32,
+      "total_points": 896,
+      "captain_name": "Barry",
+      "chip": "",
+      "yet_to_play": 11
+    },
+    {
+      "rank": 8,
       "last_rank": 8,
       "team_name": "soprano",
       "manager_name": "Hamad F",
@@ -89,25 +101,13 @@
       "yet_to_play": 11
     },
     {
-      "rank": 7,
-      "last_rank": 6,
-      "team_name": "RIP WATKINS",
-      "manager_name": "A A",
-      "team_id": 6669538,
-      "gw_points": 27,
-      "total_points": 891,
-      "captain_name": "Barry",
-      "chip": "",
-      "yet_to_play": 11
-    },
-    {
       "rank": 9,
       "last_rank": 9,
       "team_name": "man fc",
       "manager_name": "Abdulkarim  SAY MY NAME",
       "team_id": 8272581,
-      "gw_points": 40,
-      "total_points": 762,
+      "gw_points": 45,
+      "total_points": 767,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 10
@@ -117,30 +117,30 @@
     "gw": 16,
     "top_scorers": [
       {
+        "team_name": "Isco FC",
+        "manager_name": "Abdulkarim Alkholifey",
+        "points": 54
+      },
+      {
         "team_name": "Omar",
         "manager_name": "Omar Alkholifey",
-        "points": 42
+        "points": 48
       },
       {
         "team_name": "man fc",
         "manager_name": "Abdulkarim  SAY MY NAME",
-        "points": 40
-      },
-      {
-        "team_name": "Isco FC",
-        "manager_name": "Abdulkarim Alkholifey",
-        "points": 37
+        "points": 45
       }
     ],
-    "average_score": 30.2,
-    "highest_score": 42,
-    "lowest_score": 17,
+    "average_score": 34.8,
+    "highest_score": 54,
+    "lowest_score": 18,
     "derby": {
-      "team_a": "soprano",
-      "team_b": "RIP WATKINS",
-      "score_a": 891,
-      "score_b": 891,
-      "diff": 0
+      "team_a": "Eyad",
+      "team_b": "Isco FC",
+      "score_a": 944,
+      "score_b": 948,
+      "diff": 4
     },
     "bench_king": {
       "team_name": "Isco FC",
