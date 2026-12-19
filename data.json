@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 16,
-  "last_updated": "2026-12-19T16:25:25.161666+00:00",
+  "last_updated": "2026-12-19T16:30:37.452390+00:00",
   "players": [
     {
       "rank": 1,
@@ -22,8 +22,8 @@
       "team_name": "Isco FC",
       "manager_name": "Abdulkarim Alkholifey",
       "team_id": 379699,
-      "gw_points": 54,
-      "total_points": 948,
+      "gw_points": 53,
+      "total_points": 947,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
@@ -119,7 +119,7 @@
       {
         "team_name": "Isco FC",
         "manager_name": "Abdulkarim Alkholifey",
-        "points": 54
+        "points": 53
       },
       {
         "team_name": "Omar",
@@ -132,15 +132,15 @@
         "points": 45
       }
     ],
-    "average_score": 34.8,
-    "highest_score": 54,
+    "average_score": 34.7,
+    "highest_score": 53,
     "lowest_score": 18,
     "derby": {
       "team_a": "Eyad",
       "team_b": "Isco FC",
       "score_a": 944,
-      "score_b": 948,
-      "diff": 4
+      "score_b": 947,
+      "diff": 3
     },
     "bench_king": {
       "team_name": "Isco FC",
