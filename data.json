@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 16,
-  "last_updated": "2026-12-19T13:50:29.471187+00:00",
+  "last_updated": "2026-12-19T13:55:25.263890+00:00",
   "players": [
     {
       "rank": 1,
@@ -70,8 +70,8 @@
       "team_name": "Pushing's Team",
       "manager_name": "Pushing First place",
       "team_id": 12546,
-      "gw_points": 17,
-      "total_points": 885,
+      "gw_points": 18,
+      "total_points": 886,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
@@ -106,8 +106,8 @@
       "team_name": "man fc",
       "manager_name": "Abdulkarim  SAY MY NAME",
       "team_id": 8272581,
-      "gw_points": 17,
-      "total_points": 739,
+      "gw_points": 18,
+      "total_points": 740,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
@@ -119,12 +119,12 @@
       {
         "team_name": "Pushing's Team",
         "manager_name": "Pushing First place",
-        "points": 17
+        "points": 18
       },
       {
         "team_name": "man fc",
         "manager_name": "Abdulkarim  SAY MY NAME",
-        "points": 17
+        "points": 18
       },
       {
         "team_name": "Omar",
@@ -132,8 +132,8 @@
         "points": 0
       }
     ],
-    "average_score": 3.8,
-    "highest_score": 17,
+    "average_score": 4.0,
+    "highest_score": 18,
     "lowest_score": 0,
     "derby": {
       "team_a": "Sultan",
@@ -145,7 +145,7 @@
     "bench_king": {
       "team_name": "Isco FC",
       "manager_name": "Abdulkarim Alkholifey",
-      "bench_points": 17
+      "bench_points": 18
     },
     "worst_captain": {
       "team_name": "Omar",
