@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 16,
-  "last_updated": "2026-12-20T17:00:42.319809+00:00",
+  "last_updated": "2026-12-20T17:05:30.413747+00:00",
   "players": [
     {
       "rank": 1,
@@ -54,6 +54,18 @@
     },
     {
       "rank": 5,
+      "last_rank": 5,
+      "team_name": "Sultan",
+      "manager_name": "Sultan Adel",
+      "team_id": 8036192,
+      "gw_points": 60,
+      "total_points": 953,
+      "captain_name": "Haaland",
+      "chip": "",
+      "yet_to_play": 6
+    },
+    {
+      "rank": 6,
       "last_rank": 7,
       "team_name": "Pushing's Team",
       "manager_name": "Pushing First place",
@@ -63,18 +75,6 @@
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 4
-    },
-    {
-      "rank": 6,
-      "last_rank": 5,
-      "team_name": "Sultan",
-      "manager_name": "Sultan Adel",
-      "team_id": 8036192,
-      "gw_points": 56,
-      "total_points": 949,
-      "captain_name": "Haaland",
-      "chip": "",
-      "yet_to_play": 6
     },
     {
       "rank": 7,
@@ -106,8 +106,8 @@
       "team_name": "man fc",
       "manager_name": "Abdulkarim  SAY MY NAME",
       "team_id": 8272581,
-      "gw_points": 94,
-      "total_points": 816,
+      "gw_points": 92,
+      "total_points": 814,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 2
@@ -119,7 +119,7 @@
       {
         "team_name": "man fc",
         "manager_name": "Abdulkarim  SAY MY NAME",
-        "points": 94
+        "points": 92
       },
       {
         "team_name": "Omar",
@@ -132,14 +132,14 @@
         "points": 88
       }
     ],
-    "average_score": 73.9,
-    "highest_score": 94,
-    "lowest_score": 56,
+    "average_score": 74.1,
+    "highest_score": 92,
+    "lowest_score": 57,
     "derby": {
-      "team_a": "Isco FC",
-      "team_b": "Eyad",
-      "score_a": 982,
-      "score_b": 983,
+      "team_a": "Pushing's Team",
+      "team_b": "Sultan",
+      "score_a": 952,
+      "score_b": 953,
       "diff": 1
     },
     "bench_king": {
