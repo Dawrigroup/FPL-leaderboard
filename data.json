@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 16,
-  "last_updated": "2026-12-20T16:35:40.574825+00:00",
+  "last_updated": "2026-12-20T16:40:28.612725+00:00",
   "players": [
     {
       "rank": 1,
@@ -106,8 +106,8 @@
       "team_name": "man fc",
       "manager_name": "Abdulkarim  SAY MY NAME",
       "team_id": 8272581,
-      "gw_points": 89,
-      "total_points": 811,
+      "gw_points": 92,
+      "total_points": 814,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 2
@@ -117,14 +117,14 @@
     "gw": 16,
     "top_scorers": [
       {
+        "team_name": "man fc",
+        "manager_name": "Abdulkarim  SAY MY NAME",
+        "points": 92
+      },
+      {
         "team_name": "Omar",
         "manager_name": "Omar Alkholifey",
         "points": 91
-      },
-      {
-        "team_name": "man fc",
-        "manager_name": "Abdulkarim  SAY MY NAME",
-        "points": 89
       },
       {
         "team_name": "Isco FC",
@@ -132,8 +132,8 @@
         "points": 88
       }
     ],
-    "average_score": 73.3,
-    "highest_score": 91,
+    "average_score": 73.7,
+    "highest_score": 92,
     "lowest_score": 56,
     "derby": {
       "team_a": "Isco FC",
