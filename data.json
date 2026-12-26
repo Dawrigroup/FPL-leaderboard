@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 17,
-  "last_updated": "2026-12-26T21:40:30.587202+00:00",
+  "last_updated": "2026-12-26T21:45:43.164688+00:00",
   "players": [
     {
       "rank": 1,
@@ -46,8 +46,8 @@
       "team_name": "Doku the goat",
       "manager_name": "Doku Is the best winger",
       "team_id": 4359394,
-      "gw_points": 57,
-      "total_points": 1030,
+      "gw_points": 58,
+      "total_points": 1031,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 6
@@ -132,15 +132,15 @@
         "points": 58
       }
     ],
-    "average_score": 53.3,
+    "average_score": 53.4,
     "highest_score": 67,
     "lowest_score": 43,
     "derby": {
-      "team_a": "Sultan",
-      "team_b": "Doku the goat",
-      "score_a": 1026,
-      "score_b": 1030,
-      "diff": 4
+      "team_a": "Doku the goat",
+      "team_b": "Eyad",
+      "score_a": 1031,
+      "score_b": 1034,
+      "diff": 3
     },
     "bench_king": {
       "team_name": "soprano",
