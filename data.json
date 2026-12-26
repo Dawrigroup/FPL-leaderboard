@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 17,
-  "last_updated": "2026-12-26T13:50:31.598104+00:00",
+  "last_updated": "2026-12-26T13:55:26.163546+00:00",
   "players": [
     {
       "rank": 1,
@@ -106,8 +106,8 @@
       "team_name": "man fc",
       "manager_name": "Abdulkarim  SAY MY NAME",
       "team_id": 8272581,
-      "gw_points": 18,
-      "total_points": 820,
+      "gw_points": 19,
+      "total_points": 821,
       "captain_name": "De Cuyper",
       "chip": "",
       "yet_to_play": 11
@@ -119,7 +119,7 @@
       {
         "team_name": "man fc",
         "manager_name": "Abdulkarim  SAY MY NAME",
-        "points": 18
+        "points": 19
       },
       {
         "team_name": "Sultan",
@@ -132,8 +132,8 @@
         "points": 9
       }
     ],
-    "average_score": 6.8,
-    "highest_score": 18,
+    "average_score": 6.9,
+    "highest_score": 19,
     "lowest_score": 0,
     "derby": {
       "team_a": "Sultan",
