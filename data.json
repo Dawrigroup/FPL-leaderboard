@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 17,
-  "last_updated": "2026-12-26T16:15:37.881076+00:00",
+  "last_updated": "2026-12-26T16:20:31.589042+00:00",
   "players": [
     {
       "rank": 1,
@@ -22,8 +22,8 @@
       "team_name": "Isco FC",
       "manager_name": "Abdulkarim Alkholifey",
       "team_id": 379699,
-      "gw_points": 14,
-      "total_points": 1014,
+      "gw_points": 15,
+      "total_points": 1015,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 10
@@ -42,6 +42,18 @@
     },
     {
       "rank": 4,
+      "last_rank": 5,
+      "team_name": "Doku the goat",
+      "manager_name": "Doku Is the best winger",
+      "team_id": 4359394,
+      "gw_points": 23,
+      "total_points": 996,
+      "captain_name": "Haaland",
+      "chip": "",
+      "yet_to_play": 10
+    },
+    {
+      "rank": 5,
       "last_rank": 4,
       "team_name": "Sultan",
       "manager_name": "Sultan Adel",
@@ -51,18 +63,6 @@
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 9
-    },
-    {
-      "rank": 5,
-      "last_rank": 5,
-      "team_name": "Doku the goat",
-      "manager_name": "Doku Is the best winger",
-      "team_id": 4359394,
-      "gw_points": 18,
-      "total_points": 991,
-      "captain_name": "Haaland",
-      "chip": "",
-      "yet_to_play": 10
     },
     {
       "rank": 6,
@@ -82,8 +82,8 @@
       "team_name": "RIP WATKINS",
       "manager_name": "A A",
       "team_id": 6669538,
-      "gw_points": 20,
-      "total_points": 954,
+      "gw_points": 21,
+      "total_points": 955,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 10
@@ -94,8 +94,8 @@
       "team_name": "soprano",
       "manager_name": "Hamad F",
       "team_id": 5655741,
-      "gw_points": 10,
-      "total_points": 945,
+      "gw_points": 11,
+      "total_points": 946,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
@@ -122,30 +122,30 @@
         "points": 35
       },
       {
-        "team_name": "RIP WATKINS",
-        "manager_name": "A A",
-        "points": 20
-      },
-      {
         "team_name": "Doku the goat",
         "manager_name": "Doku Is the best winger",
-        "points": 18
+        "points": 23
+      },
+      {
+        "team_name": "RIP WATKINS",
+        "manager_name": "A A",
+        "points": 21
       }
     ],
-    "average_score": 16.4,
+    "average_score": 17.3,
     "highest_score": 35,
     "lowest_score": 10,
     "derby": {
-      "team_a": "Doku the goat",
-      "team_b": "Sultan",
-      "score_a": 991,
-      "score_b": 994,
-      "diff": 3
+      "team_a": "Sultan",
+      "team_b": "Doku the goat",
+      "score_a": 994,
+      "score_b": 996,
+      "diff": 2
     },
     "bench_king": {
       "team_name": "Pushing's Team",
       "manager_name": "Pushing First place",
-      "bench_points": 4
+      "bench_points": 11
     },
     "worst_captain": {
       "team_name": "Omar",
@@ -159,7 +159,7 @@
       "manager_name": "Abdulkarim  SAY MY NAME",
       "captain_id": 115,
       "captain_name": "De Cuyper",
-      "captain_points": 6
+      "captain_points": 5
     }
   }
 }
