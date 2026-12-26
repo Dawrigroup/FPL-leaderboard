@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 17,
-  "last_updated": "2026-12-26T20:00:48.597901+00:00",
+  "last_updated": "2026-12-26T20:05:38.917389+00:00",
   "players": [
     {
       "rank": 1,
@@ -10,8 +10,8 @@
       "team_name": "Omar",
       "manager_name": "Omar Alkholifey",
       "team_id": 58609,
-      "gw_points": 22,
-      "total_points": 1053,
+      "gw_points": 24,
+      "total_points": 1055,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 4
@@ -22,8 +22,8 @@
       "team_name": "Isco FC",
       "manager_name": "Abdulkarim Alkholifey",
       "team_id": 379699,
-      "gw_points": 32,
-      "total_points": 1032,
+      "gw_points": 35,
+      "total_points": 1035,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 2
@@ -34,8 +34,8 @@
       "team_name": "Eyad",
       "manager_name": "eyad Fares",
       "team_id": 7300406,
-      "gw_points": 19,
-      "total_points": 1010,
+      "gw_points": 21,
+      "total_points": 1012,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 5
@@ -46,8 +46,8 @@
       "team_name": "Doku the goat",
       "manager_name": "Doku Is the best winger",
       "team_id": 4359394,
-      "gw_points": 33,
-      "total_points": 1006,
+      "gw_points": 35,
+      "total_points": 1008,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 6
@@ -58,8 +58,8 @@
       "team_name": "Sultan",
       "manager_name": "Sultan Adel",
       "team_id": 8036192,
-      "gw_points": 21,
-      "total_points": 1002,
+      "gw_points": 23,
+      "total_points": 1004,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 6
@@ -70,8 +70,8 @@
       "team_name": "Pushing's Team",
       "manager_name": "Pushing First place",
       "team_id": 12546,
-      "gw_points": 32,
-      "total_points": 991,
+      "gw_points": 35,
+      "total_points": 994,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 5
@@ -82,8 +82,8 @@
       "team_name": "RIP WATKINS",
       "manager_name": "A A",
       "team_id": 6669538,
-      "gw_points": 36,
-      "total_points": 970,
+      "gw_points": 38,
+      "total_points": 972,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 4
@@ -94,8 +94,8 @@
       "team_name": "soprano",
       "manager_name": "Hamad F",
       "team_id": 5655741,
-      "gw_points": 22,
-      "total_points": 957,
+      "gw_points": 24,
+      "total_points": 959,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 5
@@ -106,8 +106,8 @@
       "team_name": "man fc",
       "manager_name": "Abdulkarim  SAY MY NAME",
       "team_id": 8272581,
-      "gw_points": 53,
-      "total_points": 855,
+      "gw_points": 55,
+      "total_points": 857,
       "captain_name": "De Cuyper",
       "chip": "",
       "yet_to_play": 3
@@ -119,27 +119,27 @@
       {
         "team_name": "man fc",
         "manager_name": "Abdulkarim  SAY MY NAME",
-        "points": 53
+        "points": 55
       },
       {
         "team_name": "RIP WATKINS",
         "manager_name": "A A",
-        "points": 36
+        "points": 38
       },
       {
-        "team_name": "Doku the goat",
-        "manager_name": "Doku Is the best winger",
-        "points": 33
+        "team_name": "Isco FC",
+        "manager_name": "Abdulkarim Alkholifey",
+        "points": 35
       }
     ],
-    "average_score": 30.0,
-    "highest_score": 53,
-    "lowest_score": 19,
+    "average_score": 32.2,
+    "highest_score": 55,
+    "lowest_score": 21,
     "derby": {
       "team_a": "Sultan",
       "team_b": "Doku the goat",
-      "score_a": 1002,
-      "score_b": 1006,
+      "score_a": 1004,
+      "score_b": 1008,
       "diff": 4
     },
     "bench_king": {
@@ -152,7 +152,7 @@
       "manager_name": "Omar Alkholifey",
       "captain_id": 411,
       "captain_name": "Haaland",
-      "captain_points": 0
+      "captain_points": 1
     },
     "best_differential_captain": {
       "team_name": "man fc",
