@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 17,
-  "last_updated": "2026-12-26T12:50:31.411873+00:00",
+  "last_updated": "2026-12-26T12:55:36.194851+00:00",
   "players": [
     {
       "rank": 1,
@@ -46,8 +46,8 @@
       "team_name": "Sultan",
       "manager_name": "Sultan Adel",
       "team_id": 8036192,
-      "gw_points": 6,
-      "total_points": 987,
+      "gw_points": 9,
+      "total_points": 990,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
@@ -58,8 +58,8 @@
       "team_name": "Doku the goat",
       "manager_name": "Doku Is the best winger",
       "team_id": 4359394,
-      "gw_points": 5,
-      "total_points": 978,
+      "gw_points": 8,
+      "total_points": 981,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
@@ -70,8 +70,8 @@
       "team_name": "Pushing's Team",
       "manager_name": "Pushing First place",
       "team_id": 12546,
-      "gw_points": 5,
-      "total_points": 964,
+      "gw_points": 8,
+      "total_points": 967,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
@@ -82,8 +82,8 @@
       "team_name": "RIP WATKINS",
       "manager_name": "A A",
       "team_id": 6669538,
-      "gw_points": 5,
-      "total_points": 939,
+      "gw_points": 8,
+      "total_points": 942,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
@@ -106,8 +106,8 @@
       "team_name": "man fc",
       "manager_name": "Abdulkarim  SAY MY NAME",
       "team_id": 8272581,
-      "gw_points": 10,
-      "total_points": 812,
+      "gw_points": 15,
+      "total_points": 817,
       "captain_name": "De Cuyper",
       "chip": "",
       "yet_to_play": 11
@@ -119,28 +119,28 @@
       {
         "team_name": "man fc",
         "manager_name": "Abdulkarim  SAY MY NAME",
-        "points": 10
+        "points": 15
       },
       {
         "team_name": "Sultan",
         "manager_name": "Sultan Adel",
-        "points": 6
+        "points": 9
       },
       {
         "team_name": "Doku the goat",
         "manager_name": "Doku Is the best winger",
-        "points": 5
+        "points": 8
       }
     ],
-    "average_score": 3.8,
-    "highest_score": 10,
+    "average_score": 5.7,
+    "highest_score": 15,
     "lowest_score": 0,
     "derby": {
-      "team_a": "soprano",
-      "team_b": "RIP WATKINS",
-      "score_a": 935,
-      "score_b": 939,
-      "diff": 4
+      "team_a": "Sultan",
+      "team_b": "Eyad",
+      "score_a": 990,
+      "score_b": 992,
+      "diff": 2
     },
     "bench_king": {
       "team_name": "Isco FC",
