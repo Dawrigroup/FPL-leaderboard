@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 17,
-  "last_updated": "2026-12-26T16:27:32.526096+00:00",
+  "last_updated": "2026-12-26T16:30:39.708331+00:00",
   "players": [
     {
       "rank": 1,
@@ -46,8 +46,8 @@
       "team_name": "Doku the goat",
       "manager_name": "Doku Is the best winger",
       "team_id": 4359394,
-      "gw_points": 30,
-      "total_points": 1003,
+      "gw_points": 33,
+      "total_points": 1006,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 10
@@ -129,23 +129,23 @@
       {
         "team_name": "Doku the goat",
         "manager_name": "Doku Is the best winger",
-        "points": 30
+        "points": 33
       }
     ],
-    "average_score": 27.6,
+    "average_score": 27.9,
     "highest_score": 52,
     "lowest_score": 17,
     "derby": {
-      "team_a": "Sultan",
-      "team_b": "Doku the goat",
-      "score_a": 1001,
-      "score_b": 1003,
-      "diff": 2
+      "team_a": "Doku the goat",
+      "team_b": "Eyad",
+      "score_a": 1006,
+      "score_b": 1009,
+      "diff": 3
     },
     "bench_king": {
       "team_name": "Pushing's Team",
       "manager_name": "Pushing First place",
-      "bench_points": 18
+      "bench_points": 17
     },
     "worst_captain": {
       "team_name": "Omar",
