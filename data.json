@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 17,
-  "last_updated": "2026-12-27T20:20:33.037219+00:00",
+  "last_updated": "2026-12-27T20:25:27.105831+00:00",
   "players": [
     {
       "rank": 1,
@@ -30,6 +30,18 @@
     },
     {
       "rank": 3,
+      "last_rank": 3,
+      "team_name": "Eyad",
+      "manager_name": "eyad Fares",
+      "team_id": 7300406,
+      "gw_points": 57,
+      "total_points": 1048,
+      "captain_name": "Haaland",
+      "chip": "",
+      "yet_to_play": 3
+    },
+    {
+      "rank": 4,
       "last_rank": 5,
       "team_name": "Doku the goat",
       "manager_name": "Doku Is the best winger",
@@ -39,18 +51,6 @@
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 2
-    },
-    {
-      "rank": 4,
-      "last_rank": 3,
-      "team_name": "Eyad",
-      "manager_name": "eyad Fares",
-      "team_id": 7300406,
-      "gw_points": 50,
-      "total_points": 1041,
-      "captain_name": "Haaland",
-      "chip": "",
-      "yet_to_play": 3
     },
     {
       "rank": 5,
@@ -82,8 +82,8 @@
       "team_name": "RIP WATKINS",
       "manager_name": "A A",
       "team_id": 6669538,
-      "gw_points": 67,
-      "total_points": 1001,
+      "gw_points": 74,
+      "total_points": 1008,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 2
@@ -94,8 +94,8 @@
       "team_name": "soprano",
       "manager_name": "Hamad F",
       "team_id": 5655741,
-      "gw_points": 66,
-      "total_points": 1001,
+      "gw_points": 71,
+      "total_points": 1006,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 2
@@ -106,8 +106,8 @@
       "team_name": "man fc",
       "manager_name": "Abdulkarim  SAY MY NAME",
       "team_id": 8272581,
-      "gw_points": 68,
-      "total_points": 870,
+      "gw_points": 74,
+      "total_points": 876,
       "captain_name": "De Cuyper",
       "chip": "",
       "yet_to_play": 1
@@ -117,30 +117,30 @@
     "gw": 17,
     "top_scorers": [
       {
-        "team_name": "Doku the goat",
-        "manager_name": "Doku Is the best winger",
-        "points": 69
+        "team_name": "RIP WATKINS",
+        "manager_name": "A A",
+        "points": 74
       },
       {
         "team_name": "man fc",
         "manager_name": "Abdulkarim  SAY MY NAME",
-        "points": 68
+        "points": 74
       },
       {
-        "team_name": "RIP WATKINS",
-        "manager_name": "A A",
-        "points": 67
+        "team_name": "soprano",
+        "manager_name": "Hamad F",
+        "points": 71
       }
     ],
-    "average_score": 61.1,
-    "highest_score": 69,
-    "lowest_score": 50,
+    "average_score": 63.9,
+    "highest_score": 74,
+    "lowest_score": 53,
     "derby": {
-      "team_a": "RIP WATKINS",
-      "team_b": "soprano",
-      "score_a": 1001,
-      "score_b": 1001,
-      "diff": 0
+      "team_a": "soprano",
+      "team_b": "RIP WATKINS",
+      "score_a": 1006,
+      "score_b": 1008,
+      "diff": 2
     },
     "bench_king": {
       "team_name": "soprano",
