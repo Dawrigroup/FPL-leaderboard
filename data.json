@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 17,
-  "last_updated": "2026-12-27T20:35:27.692920+00:00",
+  "last_updated": "2026-12-27T20:40:32.856675+00:00",
   "players": [
     {
       "rank": 1,
@@ -34,8 +34,8 @@
       "team_name": "Eyad",
       "manager_name": "eyad Fares",
       "team_id": 7300406,
-      "gw_points": 60,
-      "total_points": 1051,
+      "gw_points": 56,
+      "total_points": 1047,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 3
@@ -82,8 +82,8 @@
       "team_name": "RIP WATKINS",
       "manager_name": "A A",
       "team_id": 6669538,
-      "gw_points": 77,
-      "total_points": 1011,
+      "gw_points": 73,
+      "total_points": 1007,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 2
@@ -94,8 +94,8 @@
       "team_name": "soprano",
       "manager_name": "Hamad F",
       "team_id": 5655741,
-      "gw_points": 71,
-      "total_points": 1006,
+      "gw_points": 67,
+      "total_points": 1002,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 2
@@ -106,8 +106,8 @@
       "team_name": "man fc",
       "manager_name": "Abdulkarim  SAY MY NAME",
       "team_id": 8272581,
-      "gw_points": 74,
-      "total_points": 876,
+      "gw_points": 69,
+      "total_points": 871,
       "captain_name": "De Cuyper",
       "chip": "",
       "yet_to_play": 1
@@ -119,27 +119,27 @@
       {
         "team_name": "RIP WATKINS",
         "manager_name": "A A",
-        "points": 77
+        "points": 73
+      },
+      {
+        "team_name": "Doku the goat",
+        "manager_name": "Doku Is the best winger",
+        "points": 69
       },
       {
         "team_name": "man fc",
         "manager_name": "Abdulkarim  SAY MY NAME",
-        "points": 74
-      },
-      {
-        "team_name": "soprano",
-        "manager_name": "Hamad F",
-        "points": 71
+        "points": 69
       }
     ],
-    "average_score": 64.6,
-    "highest_score": 77,
+    "average_score": 62.7,
+    "highest_score": 73,
     "lowest_score": 53,
     "derby": {
       "team_a": "soprano",
       "team_b": "RIP WATKINS",
-      "score_a": 1006,
-      "score_b": 1011,
+      "score_a": 1002,
+      "score_b": 1007,
       "diff": 5
     },
     "bench_king": {
