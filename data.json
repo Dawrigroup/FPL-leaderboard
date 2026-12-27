@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 17,
-  "last_updated": "2026-12-27T16:30:42.325675+00:00",
+  "last_updated": "2026-12-27T16:35:24.863805+00:00",
   "players": [
     {
       "rank": 1,
@@ -10,8 +10,8 @@
       "team_name": "Omar",
       "manager_name": "Omar Alkholifey",
       "team_id": 58609,
-      "gw_points": 51,
-      "total_points": 1082,
+      "gw_points": 52,
+      "total_points": 1083,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 2
@@ -58,8 +58,8 @@
       "team_name": "Sultan",
       "manager_name": "Sultan Adel",
       "team_id": 8036192,
-      "gw_points": 47,
-      "total_points": 1028,
+      "gw_points": 49,
+      "total_points": 1030,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 4
@@ -132,9 +132,9 @@
         "points": 65
       }
     ],
-    "average_score": 59.2,
+    "average_score": 59.6,
     "highest_score": 69,
-    "lowest_score": 47,
+    "lowest_score": 48,
     "derby": {
       "team_a": "RIP WATKINS",
       "team_b": "soprano",
