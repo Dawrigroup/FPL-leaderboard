@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 18,
-  "last_updated": "2026-12-29T19:35:30.843747+00:00",
+  "last_updated": "2026-12-29T19:40:32.202780+00:00",
   "players": [
     {
       "rank": 1,
@@ -10,8 +10,8 @@
       "team_name": "Omar",
       "manager_name": "Omar Alkholifey",
       "team_id": 58609,
-      "gw_points": 4,
-      "total_points": 1090,
+      "gw_points": 8,
+      "total_points": 1094,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
@@ -42,24 +42,24 @@
     },
     {
       "rank": 4,
-      "last_rank": 4,
-      "team_name": "Doku the goat",
-      "manager_name": "Doku Is the best winger",
-      "team_id": 4359394,
-      "gw_points": 3,
-      "total_points": 1046,
+      "last_rank": 5,
+      "team_name": "Sultan",
+      "manager_name": "Sultan Adel",
+      "team_id": 8036192,
+      "gw_points": 8,
+      "total_points": 1048,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
     },
     {
       "rank": 5,
-      "last_rank": 5,
-      "team_name": "Sultan",
-      "manager_name": "Sultan Adel",
-      "team_id": 8036192,
-      "gw_points": 4,
-      "total_points": 1044,
+      "last_rank": 4,
+      "team_name": "Doku the goat",
+      "manager_name": "Doku Is the best winger",
+      "team_id": 4359394,
+      "gw_points": 3,
+      "total_points": 1046,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
@@ -106,8 +106,8 @@
       "team_name": "man fc",
       "manager_name": "Abdulkarim  SAY MY NAME",
       "team_id": 8272581,
-      "gw_points": 4,
-      "total_points": 867,
+      "gw_points": 8,
+      "total_points": 871,
       "captain_name": "Havertz",
       "chip": "",
       "yet_to_play": 11
@@ -119,27 +119,27 @@
       {
         "team_name": "Omar",
         "manager_name": "Omar Alkholifey",
-        "points": 4
+        "points": 8
       },
       {
-        "team_name": "Isco FC",
-        "manager_name": "Abdulkarim Alkholifey",
-        "points": 4
+        "team_name": "Sultan",
+        "manager_name": "Sultan Adel",
+        "points": 8
       },
       {
-        "team_name": "Eyad",
-        "manager_name": "eyad Fares",
-        "points": 4
+        "team_name": "man fc",
+        "manager_name": "Abdulkarim  SAY MY NAME",
+        "points": 8
       }
     ],
-    "average_score": 3.8,
-    "highest_score": 4,
+    "average_score": 5.1,
+    "highest_score": 8,
     "lowest_score": 3,
     "derby": {
-      "team_a": "Sultan",
-      "team_b": "Doku the goat",
-      "score_a": 1044,
-      "score_b": 1046,
+      "team_a": "Doku the goat",
+      "team_b": "Sultan",
+      "score_a": 1046,
+      "score_b": 1048,
       "diff": 2
     },
     "bench_king": {
