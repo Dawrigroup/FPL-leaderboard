@@ -1,8 +1,8 @@
 {
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
-  "current_gw": 17,
-  "last_updated": "2026-12-29T18:25:25.960760+00:00",
+  "current_gw": 18,
+  "last_updated": "2026-12-29T18:40:33.344519+00:00",
   "players": [
     {
       "rank": 1,
@@ -14,7 +14,7 @@
       "total_points": 1086,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 0
+      "yet_to_play": 11
     },
     {
       "rank": 2,
@@ -26,7 +26,7 @@
       "total_points": 1058,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 0
+      "yet_to_play": 11
     },
     {
       "rank": 3,
@@ -38,7 +38,7 @@
       "total_points": 1047,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 0
+      "yet_to_play": 11
     },
     {
       "rank": 4,
@@ -50,7 +50,7 @@
       "total_points": 1043,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 0
+      "yet_to_play": 11
     },
     {
       "rank": 5,
@@ -62,7 +62,7 @@
       "total_points": 1040,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 0
+      "yet_to_play": 11
     },
     {
       "rank": 6,
@@ -73,8 +73,8 @@
       "gw_points": 72,
       "total_points": 1031,
       "captain_name": "Haaland",
-      "chip": "",
-      "yet_to_play": 0
+      "chip": "BB",
+      "yet_to_play": 11
     },
     {
       "rank": 7,
@@ -86,7 +86,7 @@
       "total_points": 1007,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 0
+      "yet_to_play": 11
     },
     {
       "rank": 8,
@@ -98,7 +98,7 @@
       "total_points": 1002,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 0
+      "yet_to_play": 11
     },
     {
       "rank": 9,
@@ -108,13 +108,13 @@
       "team_id": 8272581,
       "gw_points": 69,
       "total_points": 871,
-      "captain_name": "De Cuyper",
+      "captain_name": "Havertz",
       "chip": "",
-      "yet_to_play": 0
+      "yet_to_play": 11
     }
   ],
   "gw_summary": {
-    "gw": 17,
+    "gw": 18,
     "top_scorers": [
       {
         "team_name": "RIP WATKINS",
@@ -143,23 +143,23 @@
       "diff": 3
     },
     "bench_king": {
-      "team_name": "soprano",
-      "manager_name": "Hamad F",
-      "bench_points": 21
+      "team_name": "Omar",
+      "manager_name": "Omar Alkholifey",
+      "bench_points": 0
     },
     "worst_captain": {
-      "team_name": "man fc",
-      "manager_name": "Abdulkarim  SAY MY NAME",
-      "captain_id": 115,
-      "captain_name": "De Cuyper",
-      "captain_points": 10
+      "team_name": "Omar",
+      "manager_name": "Omar Alkholifey",
+      "captain_id": 411,
+      "captain_name": "Haaland",
+      "captain_points": 0
     },
     "best_differential_captain": {
       "team_name": "man fc",
       "manager_name": "Abdulkarim  SAY MY NAME",
-      "captain_id": 115,
-      "captain_name": "De Cuyper",
-      "captain_points": 10
+      "captain_id": 26,
+      "captain_name": "Havertz",
+      "captain_points": 0
     }
   }
 }
