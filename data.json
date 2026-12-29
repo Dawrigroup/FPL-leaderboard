@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 18,
-  "last_updated": "2026-12-29T20:35:27.473537+00:00",
+  "last_updated": "2026-12-29T20:40:30.160821+00:00",
   "players": [
     {
       "rank": 1,
@@ -42,24 +42,24 @@
     },
     {
       "rank": 4,
-      "last_rank": 5,
-      "team_name": "Sultan",
-      "manager_name": "Sultan Adel",
-      "team_id": 8036192,
-      "gw_points": 14,
-      "total_points": 1054,
+      "last_rank": 4,
+      "team_name": "Doku the goat",
+      "manager_name": "Doku Is the best winger",
+      "team_id": 4359394,
+      "gw_points": 12,
+      "total_points": 1055,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
     },
     {
       "rank": 5,
-      "last_rank": 4,
-      "team_name": "Doku the goat",
-      "manager_name": "Doku Is the best winger",
-      "team_id": 4359394,
-      "gw_points": 10,
-      "total_points": 1053,
+      "last_rank": 5,
+      "team_name": "Sultan",
+      "manager_name": "Sultan Adel",
+      "team_id": 8036192,
+      "gw_points": 14,
+      "total_points": 1054,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
@@ -132,14 +132,14 @@
         "points": 14
       }
     ],
-    "average_score": 10.8,
+    "average_score": 11.0,
     "highest_score": 15,
     "lowest_score": 8,
     "derby": {
-      "team_a": "Doku the goat",
-      "team_b": "Sultan",
-      "score_a": 1053,
-      "score_b": 1054,
+      "team_a": "Sultan",
+      "team_b": "Doku the goat",
+      "score_a": 1054,
+      "score_b": 1055,
       "diff": 1
     },
     "bench_king": {
