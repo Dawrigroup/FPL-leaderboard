@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 18,
-  "last_updated": "2026-12-29T18:45:33.638500+00:00",
+  "last_updated": "2026-12-29T18:50:32.488947+00:00",
   "players": [
     {
       "rank": 1,
@@ -42,7 +42,7 @@
     },
     {
       "rank": 4,
-      "last_rank": 5,
+      "last_rank": 4,
       "team_name": "Doku the goat",
       "manager_name": "Doku Is the best winger",
       "team_id": 4359394,
@@ -54,7 +54,7 @@
     },
     {
       "rank": 5,
-      "last_rank": 4,
+      "last_rank": 5,
       "team_name": "Sultan",
       "manager_name": "Sultan Adel",
       "team_id": 8036192,
@@ -78,7 +78,7 @@
     },
     {
       "rank": 7,
-      "last_rank": 8,
+      "last_rank": 7,
       "team_name": "RIP WATKINS",
       "manager_name": "A A",
       "team_id": 6669538,
@@ -90,7 +90,7 @@
     },
     {
       "rank": 8,
-      "last_rank": 7,
+      "last_rank": 8,
       "team_name": "soprano",
       "manager_name": "Hamad F",
       "team_id": 5655741,
