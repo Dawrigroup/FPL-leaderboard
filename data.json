@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 18,
-  "last_updated": "2026-12-29T22:10:32.019682+00:00",
+  "last_updated": "2026-12-29T22:15:31.879220+00:00",
   "players": [
     {
       "rank": 1,
@@ -14,7 +14,7 @@
       "total_points": 1109,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 7
+      "yet_to_play": 6
     },
     {
       "rank": 2,
@@ -26,7 +26,7 @@
       "total_points": 1081,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 7
+      "yet_to_play": 6
     },
     {
       "rank": 3,
@@ -38,7 +38,7 @@
       "total_points": 1066,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 7
+      "yet_to_play": 6
     },
     {
       "rank": 4,
@@ -50,7 +50,7 @@
       "total_points": 1060,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 8
+      "yet_to_play": 6
     },
     {
       "rank": 5,
@@ -62,7 +62,7 @@
       "total_points": 1057,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 7
+      "yet_to_play": 6
     },
     {
       "rank": 6,
@@ -74,7 +74,7 @@
       "total_points": 1046,
       "captain_name": "Haaland",
       "chip": "BB",
-      "yet_to_play": 8
+      "yet_to_play": 7
     },
     {
       "rank": 7,
@@ -86,7 +86,7 @@
       "total_points": 1028,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 7
+      "yet_to_play": 6
     },
     {
       "rank": 8,
@@ -98,7 +98,7 @@
       "total_points": 1019,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 8
+      "yet_to_play": 7
     },
     {
       "rank": 9,
@@ -110,7 +110,7 @@
       "total_points": 880,
       "captain_name": "Havertz",
       "chip": "",
-      "yet_to_play": 7
+      "yet_to_play": 6
     }
   ],
   "gw_summary": {
