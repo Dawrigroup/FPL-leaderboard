@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 18,
-  "last_updated": "2026-12-29T21:10:46.320330+00:00",
+  "last_updated": "2026-12-29T21:15:30.681719+00:00",
   "players": [
     {
       "rank": 1,
@@ -22,8 +22,8 @@
       "team_name": "Isco FC",
       "manager_name": "Abdulkarim Alkholifey",
       "team_id": 379699,
-      "gw_points": 22,
-      "total_points": 1080,
+      "gw_points": 21,
+      "total_points": 1079,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
@@ -42,11 +42,11 @@
     },
     {
       "rank": 4,
-      "last_rank": 5,
-      "team_name": "Sultan",
-      "manager_name": "Sultan Adel",
-      "team_id": 8036192,
-      "gw_points": 16,
+      "last_rank": 4,
+      "team_name": "Doku the goat",
+      "manager_name": "Doku Is the best winger",
+      "team_id": 4359394,
+      "gw_points": 13,
       "total_points": 1056,
       "captain_name": "Haaland",
       "chip": "",
@@ -54,12 +54,12 @@
     },
     {
       "rank": 5,
-      "last_rank": 4,
-      "team_name": "Doku the goat",
-      "manager_name": "Doku Is the best winger",
-      "team_id": 4359394,
-      "gw_points": 13,
-      "total_points": 1056,
+      "last_rank": 5,
+      "team_name": "Sultan",
+      "manager_name": "Sultan Adel",
+      "team_id": 8036192,
+      "gw_points": 15,
+      "total_points": 1055,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
@@ -117,13 +117,13 @@
     "gw": 18,
     "top_scorers": [
       {
-        "team_name": "Isco FC",
-        "manager_name": "Abdulkarim Alkholifey",
-        "points": 22
-      },
-      {
         "team_name": "Omar",
         "manager_name": "Omar Alkholifey",
+        "points": 21
+      },
+      {
+        "team_name": "Isco FC",
+        "manager_name": "Abdulkarim Alkholifey",
         "points": 21
       },
       {
@@ -132,15 +132,15 @@
         "points": 17
       }
     ],
-    "average_score": 16.7,
-    "highest_score": 22,
+    "average_score": 16.4,
+    "highest_score": 21,
     "lowest_score": 13,
     "derby": {
       "team_a": "Sultan",
       "team_b": "Doku the goat",
-      "score_a": 1056,
+      "score_a": 1055,
       "score_b": 1056,
-      "diff": 0
+      "diff": 1
     },
     "bench_king": {
       "team_name": "Isco FC",
