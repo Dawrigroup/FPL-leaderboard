@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 18,
-  "last_updated": "2026-12-30T19:40:40.278014+00:00",
+  "last_updated": "2026-12-30T19:45:32.178942+00:00",
   "players": [
     {
       "rank": 1,
@@ -22,8 +22,8 @@
       "team_name": "Isco FC",
       "manager_name": "Abdulkarim Alkholifey",
       "team_id": 379699,
-      "gw_points": 29,
-      "total_points": 1087,
+      "gw_points": 34,
+      "total_points": 1092,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 6
@@ -70,8 +70,8 @@
       "team_name": "Pushing's Team",
       "manager_name": "Pushing First place",
       "team_id": 12546,
-      "gw_points": 19,
-      "total_points": 1050,
+      "gw_points": 24,
+      "total_points": 1055,
       "captain_name": "Haaland",
       "chip": "BB",
       "yet_to_play": 7
@@ -106,8 +106,8 @@
       "team_name": "man fc",
       "manager_name": "Abdulkarim  SAY MY NAME",
       "team_id": 8272581,
-      "gw_points": 22,
-      "total_points": 885,
+      "gw_points": 27,
+      "total_points": 890,
       "captain_name": "Havertz",
       "chip": "",
       "yet_to_play": 6
@@ -119,21 +119,21 @@
       {
         "team_name": "Isco FC",
         "manager_name": "Abdulkarim Alkholifey",
-        "points": 29
+        "points": 34
+      },
+      {
+        "team_name": "man fc",
+        "manager_name": "Abdulkarim  SAY MY NAME",
+        "points": 27
       },
       {
         "team_name": "Omar",
         "manager_name": "Omar Alkholifey",
         "points": 26
-      },
-      {
-        "team_name": "Eyad",
-        "manager_name": "eyad Fares",
-        "points": 25
       }
     ],
-    "average_score": 22.9,
-    "highest_score": 29,
+    "average_score": 24.6,
+    "highest_score": 34,
     "lowest_score": 17,
     "derby": {
       "team_a": "Doku the goat",
