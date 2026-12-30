@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 18,
-  "last_updated": "2026-12-30T21:00:49.798060+00:00",
+  "last_updated": "2026-12-30T21:05:25.709457+00:00",
   "players": [
     {
       "rank": 1,
@@ -10,8 +10,8 @@
       "team_name": "Omar",
       "manager_name": "Omar Alkholifey",
       "team_id": 58609,
-      "gw_points": 46,
-      "total_points": 1132,
+      "gw_points": 45,
+      "total_points": 1131,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 6
@@ -22,8 +22,8 @@
       "team_name": "Isco FC",
       "manager_name": "Abdulkarim Alkholifey",
       "team_id": 379699,
-      "gw_points": 60,
-      "total_points": 1118,
+      "gw_points": 59,
+      "total_points": 1117,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 6
@@ -82,8 +82,8 @@
       "team_name": "RIP WATKINS",
       "manager_name": "A A",
       "team_id": 6669538,
-      "gw_points": 36,
-      "total_points": 1043,
+      "gw_points": 35,
+      "total_points": 1042,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 6
@@ -106,8 +106,8 @@
       "team_name": "man fc",
       "manager_name": "Abdulkarim  SAY MY NAME",
       "team_id": 8272581,
-      "gw_points": 57,
-      "total_points": 920,
+      "gw_points": 56,
+      "total_points": 919,
       "captain_name": "Havertz",
       "chip": "",
       "yet_to_play": 6
@@ -119,21 +119,21 @@
       {
         "team_name": "Isco FC",
         "manager_name": "Abdulkarim Alkholifey",
-        "points": 60
+        "points": 59
       },
       {
         "team_name": "man fc",
         "manager_name": "Abdulkarim  SAY MY NAME",
-        "points": 57
+        "points": 56
       },
       {
-        "team_name": "Omar",
-        "manager_name": "Omar Alkholifey",
+        "team_name": "Pushing's Team",
+        "manager_name": "Pushing First place",
         "points": 46
       }
     ],
-    "average_score": 41.2,
-    "highest_score": 60,
+    "average_score": 40.8,
+    "highest_score": 59,
     "lowest_score": 21,
     "derby": {
       "team_a": "Sultan",
