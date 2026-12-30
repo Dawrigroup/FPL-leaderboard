@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 18,
-  "last_updated": "2026-12-30T20:20:33.501000+00:00",
+  "last_updated": "2026-12-30T20:25:26.746404+00:00",
   "players": [
     {
       "rank": 1,
@@ -10,8 +10,8 @@
       "team_name": "Omar",
       "manager_name": "Omar Alkholifey",
       "team_id": 58609,
-      "gw_points": 29,
-      "total_points": 1115,
+      "gw_points": 28,
+      "total_points": 1114,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 6
@@ -22,8 +22,8 @@
       "team_name": "Isco FC",
       "manager_name": "Abdulkarim Alkholifey",
       "team_id": 379699,
-      "gw_points": 52,
-      "total_points": 1110,
+      "gw_points": 51,
+      "total_points": 1109,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 6
@@ -82,8 +82,8 @@
       "team_name": "RIP WATKINS",
       "manager_name": "A A",
       "team_id": 6669538,
-      "gw_points": 28,
-      "total_points": 1035,
+      "gw_points": 27,
+      "total_points": 1034,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 6
@@ -106,8 +106,8 @@
       "team_name": "man fc",
       "manager_name": "Abdulkarim  SAY MY NAME",
       "team_id": 8272581,
-      "gw_points": 46,
-      "total_points": 909,
+      "gw_points": 45,
+      "total_points": 908,
       "captain_name": "Havertz",
       "chip": "",
       "yet_to_play": 6
@@ -119,12 +119,12 @@
       {
         "team_name": "Isco FC",
         "manager_name": "Abdulkarim Alkholifey",
-        "points": 52
+        "points": 51
       },
       {
         "team_name": "man fc",
         "manager_name": "Abdulkarim  SAY MY NAME",
-        "points": 46
+        "points": 45
       },
       {
         "team_name": "Pushing's Team",
@@ -132,15 +132,15 @@
         "points": 36
       }
     ],
-    "average_score": 33.1,
-    "highest_score": 52,
+    "average_score": 32.7,
+    "highest_score": 51,
     "lowest_score": 20,
     "derby": {
       "team_a": "soprano",
       "team_b": "RIP WATKINS",
       "score_a": 1033,
-      "score_b": 1035,
-      "diff": 2
+      "score_b": 1034,
+      "diff": 1
     },
     "bench_king": {
       "team_name": "Isco FC",
