@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 18,
-  "last_updated": "2026-12-30T20:15:36.444602+00:00",
+  "last_updated": "2026-12-30T20:20:33.501000+00:00",
   "players": [
     {
       "rank": 1,
@@ -10,8 +10,8 @@
       "team_name": "Omar",
       "manager_name": "Omar Alkholifey",
       "team_id": 58609,
-      "gw_points": 26,
-      "total_points": 1112,
+      "gw_points": 29,
+      "total_points": 1115,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 6
@@ -22,8 +22,8 @@
       "team_name": "Isco FC",
       "manager_name": "Abdulkarim Alkholifey",
       "team_id": 379699,
-      "gw_points": 42,
-      "total_points": 1100,
+      "gw_points": 52,
+      "total_points": 1110,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 6
@@ -34,8 +34,8 @@
       "team_name": "Eyad",
       "manager_name": "eyad Fares",
       "team_id": 7300406,
-      "gw_points": 25,
-      "total_points": 1072,
+      "gw_points": 35,
+      "total_points": 1082,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 6
@@ -46,8 +46,8 @@
       "team_name": "Pushing's Team",
       "manager_name": "Pushing First place",
       "team_id": 12546,
-      "gw_points": 32,
-      "total_points": 1063,
+      "gw_points": 36,
+      "total_points": 1067,
       "captain_name": "Haaland",
       "chip": "BB",
       "yet_to_play": 7
@@ -58,8 +58,8 @@
       "team_name": "Doku the goat",
       "manager_name": "Doku Is the best winger",
       "team_id": 4359394,
-      "gw_points": 17,
-      "total_points": 1060,
+      "gw_points": 20,
+      "total_points": 1063,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 6
@@ -70,8 +70,8 @@
       "team_name": "Sultan",
       "manager_name": "Sultan Adel",
       "team_id": 8036192,
-      "gw_points": 19,
-      "total_points": 1059,
+      "gw_points": 21,
+      "total_points": 1061,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 6
@@ -82,8 +82,8 @@
       "team_name": "RIP WATKINS",
       "manager_name": "A A",
       "team_id": 6669538,
-      "gw_points": 24,
-      "total_points": 1031,
+      "gw_points": 28,
+      "total_points": 1035,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 6
@@ -94,8 +94,8 @@
       "team_name": "soprano",
       "manager_name": "Hamad F",
       "team_id": 5655741,
-      "gw_points": 22,
-      "total_points": 1024,
+      "gw_points": 31,
+      "total_points": 1033,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 7
@@ -106,8 +106,8 @@
       "team_name": "man fc",
       "manager_name": "Abdulkarim  SAY MY NAME",
       "team_id": 8272581,
-      "gw_points": 43,
-      "total_points": 906,
+      "gw_points": 46,
+      "total_points": 909,
       "captain_name": "Havertz",
       "chip": "",
       "yet_to_play": 6
@@ -117,35 +117,35 @@
     "gw": 18,
     "top_scorers": [
       {
-        "team_name": "man fc",
-        "manager_name": "Abdulkarim  SAY MY NAME",
-        "points": 43
-      },
-      {
         "team_name": "Isco FC",
         "manager_name": "Abdulkarim Alkholifey",
-        "points": 42
+        "points": 52
+      },
+      {
+        "team_name": "man fc",
+        "manager_name": "Abdulkarim  SAY MY NAME",
+        "points": 46
       },
       {
         "team_name": "Pushing's Team",
         "manager_name": "Pushing First place",
-        "points": 32
+        "points": 36
       }
     ],
-    "average_score": 27.8,
-    "highest_score": 43,
-    "lowest_score": 17,
+    "average_score": 33.1,
+    "highest_score": 52,
+    "lowest_score": 20,
     "derby": {
-      "team_a": "Sultan",
-      "team_b": "Doku the goat",
-      "score_a": 1059,
-      "score_b": 1060,
-      "diff": 1
+      "team_a": "soprano",
+      "team_b": "RIP WATKINS",
+      "score_a": 1033,
+      "score_b": 1035,
+      "diff": 2
     },
     "bench_king": {
       "team_name": "Isco FC",
       "manager_name": "Abdulkarim Alkholifey",
-      "bench_points": 17
+      "bench_points": 16
     },
     "worst_captain": {
       "team_name": "Omar",
