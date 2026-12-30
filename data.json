@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 18,
-  "last_updated": "2026-12-30T21:25:24.199870+00:00",
+  "last_updated": "2026-12-30T21:30:39.211822+00:00",
   "players": [
     {
       "rank": 1,
@@ -10,11 +10,11 @@
       "team_name": "Omar",
       "manager_name": "Omar Alkholifey",
       "team_id": 58609,
-      "gw_points": 52,
-      "total_points": 1138,
+      "gw_points": 55,
+      "total_points": 1141,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 5
+      "yet_to_play": 4
     },
     {
       "rank": 2,
@@ -22,11 +22,11 @@
       "team_name": "Isco FC",
       "manager_name": "Abdulkarim Alkholifey",
       "team_id": 379699,
-      "gw_points": 67,
-      "total_points": 1125,
+      "gw_points": 66,
+      "total_points": 1124,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 6
+      "yet_to_play": 4
     },
     {
       "rank": 3,
@@ -34,11 +34,11 @@
       "team_name": "Eyad",
       "manager_name": "eyad Fares",
       "team_id": 7300406,
-      "gw_points": 48,
-      "total_points": 1095,
+      "gw_points": 52,
+      "total_points": 1099,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 4
+      "yet_to_play": 3
     },
     {
       "rank": 4,
@@ -46,11 +46,11 @@
       "team_name": "Pushing's Team",
       "manager_name": "Pushing First place",
       "team_id": 12546,
-      "gw_points": 49,
-      "total_points": 1080,
+      "gw_points": 53,
+      "total_points": 1084,
       "captain_name": "Haaland",
       "chip": "BB",
-      "yet_to_play": 5
+      "yet_to_play": 3
     },
     {
       "rank": 5,
@@ -62,7 +62,7 @@
       "total_points": 1074,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 4
+      "yet_to_play": 2
     },
     {
       "rank": 6,
@@ -70,8 +70,8 @@
       "team_name": "Doku the goat",
       "manager_name": "Doku Is the best winger",
       "team_id": 4359394,
-      "gw_points": 23,
-      "total_points": 1066,
+      "gw_points": 27,
+      "total_points": 1070,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 4
@@ -82,8 +82,8 @@
       "team_name": "RIP WATKINS",
       "manager_name": "A A",
       "team_id": 6669538,
-      "gw_points": 38,
-      "total_points": 1045,
+      "gw_points": 41,
+      "total_points": 1048,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 4
@@ -98,7 +98,7 @@
       "total_points": 1043,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 6
+      "yet_to_play": 5
     },
     {
       "rank": 9,
@@ -106,11 +106,11 @@
       "team_name": "man fc",
       "manager_name": "Abdulkarim  SAY MY NAME",
       "team_id": 8272581,
-      "gw_points": 59,
-      "total_points": 922,
+      "gw_points": 58,
+      "total_points": 921,
       "captain_name": "Havertz",
       "chip": "",
-      "yet_to_play": 4
+      "yet_to_play": 3
     }
   ],
   "gw_summary": {
@@ -119,28 +119,28 @@
       {
         "team_name": "Isco FC",
         "manager_name": "Abdulkarim Alkholifey",
-        "points": 67
+        "points": 66
       },
       {
         "team_name": "man fc",
         "manager_name": "Abdulkarim  SAY MY NAME",
-        "points": 59
+        "points": 58
       },
       {
         "team_name": "Omar",
         "manager_name": "Omar Alkholifey",
-        "points": 52
+        "points": 55
       }
     ],
-    "average_score": 45.7,
-    "highest_score": 67,
-    "lowest_score": 23,
+    "average_score": 47.4,
+    "highest_score": 66,
+    "lowest_score": 27,
     "derby": {
-      "team_a": "soprano",
-      "team_b": "RIP WATKINS",
-      "score_a": 1043,
-      "score_b": 1045,
-      "diff": 2
+      "team_a": "Doku the goat",
+      "team_b": "Sultan",
+      "score_a": 1070,
+      "score_b": 1074,
+      "diff": 4
     },
     "bench_king": {
       "team_name": "Isco FC",
