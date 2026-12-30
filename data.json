@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 18,
-  "last_updated": "2026-12-30T20:00:47.422295+00:00",
+  "last_updated": "2026-12-30T20:05:27.781203+00:00",
   "players": [
     {
       "rank": 1,
@@ -22,8 +22,8 @@
       "team_name": "Isco FC",
       "manager_name": "Abdulkarim Alkholifey",
       "team_id": 379699,
-      "gw_points": 43,
-      "total_points": 1101,
+      "gw_points": 42,
+      "total_points": 1100,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 6
@@ -34,8 +34,8 @@
       "team_name": "Eyad",
       "manager_name": "eyad Fares",
       "team_id": 7300406,
-      "gw_points": 28,
-      "total_points": 1075,
+      "gw_points": 27,
+      "total_points": 1074,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 6
@@ -94,8 +94,8 @@
       "team_name": "soprano",
       "manager_name": "Hamad F",
       "team_id": 5655741,
-      "gw_points": 23,
-      "total_points": 1025,
+      "gw_points": 22,
+      "total_points": 1024,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 7
@@ -119,7 +119,7 @@
       {
         "team_name": "Isco FC",
         "manager_name": "Abdulkarim Alkholifey",
-        "points": 43
+        "points": 42
       },
       {
         "team_name": "man fc",
@@ -132,8 +132,8 @@
         "points": 34
       }
     ],
-    "average_score": 28.1,
-    "highest_score": 43,
+    "average_score": 27.8,
+    "highest_score": 42,
     "lowest_score": 17,
     "derby": {
       "team_a": "Doku the goat",
