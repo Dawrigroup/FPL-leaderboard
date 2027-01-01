@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 19,
-  "last_updated": "2027-01-01T21:40:25.373683+00:00",
+  "last_updated": "2027-01-01T21:43:43.456053+00:00",
   "players": [
     {
       "rank": 1,
@@ -10,8 +10,8 @@
       "team_name": "Omar",
       "manager_name": "Omar Alkholifey",
       "team_id": 58609,
-      "gw_points": 19,
-      "total_points": 1185,
+      "gw_points": 14,
+      "total_points": 1180,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
@@ -22,8 +22,8 @@
       "team_name": "Isco FC",
       "manager_name": "Abdulkarim Alkholifey",
       "team_id": 379699,
-      "gw_points": 13,
-      "total_points": 1152,
+      "gw_points": 4,
+      "total_points": 1143,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 11
@@ -34,8 +34,8 @@
       "team_name": "Eyad",
       "manager_name": "eyad Fares",
       "team_id": 7300406,
-      "gw_points": 7,
-      "total_points": 1127,
+      "gw_points": 2,
+      "total_points": 1122,
       "captain_name": "Haaland",
       "chip": "FT",
       "yet_to_play": 11
@@ -78,18 +78,6 @@
     },
     {
       "rank": 7,
-      "last_rank": 8,
-      "team_name": "soprano",
-      "manager_name": "Hamad F",
-      "team_id": 5655741,
-      "gw_points": 7,
-      "total_points": 1068,
-      "captain_name": "Haaland",
-      "chip": "",
-      "yet_to_play": 11
-    },
-    {
-      "rank": 8,
       "last_rank": 7,
       "team_name": "RIP WATKINS",
       "manager_name": "A A",
@@ -98,6 +86,18 @@
       "total_points": 1064,
       "captain_name": "Haaland",
       "chip": "FT",
+      "yet_to_play": 11
+    },
+    {
+      "rank": 8,
+      "last_rank": 8,
+      "team_name": "soprano",
+      "manager_name": "Hamad F",
+      "team_id": 5655741,
+      "gw_points": 2,
+      "total_points": 1063,
+      "captain_name": "Haaland",
+      "chip": "",
       "yet_to_play": 11
     },
     {
@@ -119,33 +119,33 @@
       {
         "team_name": "Omar",
         "manager_name": "Omar Alkholifey",
-        "points": 19
-      },
-      {
-        "team_name": "Isco FC",
-        "manager_name": "Abdulkarim Alkholifey",
-        "points": 13
+        "points": 14
       },
       {
         "team_name": "Sultan",
         "manager_name": "Sultan Adel",
         "points": 12
+      },
+      {
+        "team_name": "man fc",
+        "manager_name": "Abdulkarim  SAY MY NAME",
+        "points": 12
       }
     ],
-    "average_score": 8.0,
-    "highest_score": 19,
+    "average_score": 5.3,
+    "highest_score": 14,
     "lowest_score": 0,
     "derby": {
-      "team_a": "RIP WATKINS",
-      "team_b": "soprano",
-      "score_a": 1064,
-      "score_b": 1068,
-      "diff": 4
+      "team_a": "soprano",
+      "team_b": "RIP WATKINS",
+      "score_a": 1063,
+      "score_b": 1064,
+      "diff": 1
     },
     "bench_king": {
       "team_name": "Isco FC",
       "manager_name": "Abdulkarim Alkholifey",
-      "bench_points": 10
+      "bench_points": 4
     },
     "worst_captain": {
       "team_name": "Omar",
