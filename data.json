@@ -1,8 +1,8 @@
 {
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
-  "current_gw": 18,
-  "last_updated": "2027-01-01T18:55:23.153417+00:00",
+  "current_gw": 19,
+  "last_updated": "2027-01-01T19:10:29.952882+00:00",
   "players": [
     {
       "rank": 1,
@@ -14,7 +14,7 @@
       "total_points": 1166,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 0
+      "yet_to_play": 11
     },
     {
       "rank": 2,
@@ -26,7 +26,7 @@
       "total_points": 1139,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 0
+      "yet_to_play": 11
     },
     {
       "rank": 3,
@@ -37,8 +37,8 @@
       "gw_points": 73,
       "total_points": 1120,
       "captain_name": "Haaland",
-      "chip": "",
-      "yet_to_play": 0
+      "chip": "FT",
+      "yet_to_play": 11
     },
     {
       "rank": 4,
@@ -48,9 +48,9 @@
       "team_id": 12546,
       "gw_points": 69,
       "total_points": 1100,
-      "captain_name": "Haaland",
-      "chip": "BB",
-      "yet_to_play": 0
+      "captain_name": "Isak",
+      "chip": "FT",
+      "yet_to_play": 11
     },
     {
       "rank": 5,
@@ -62,7 +62,7 @@
       "total_points": 1086,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 0
+      "yet_to_play": 11
     },
     {
       "rank": 6,
@@ -74,7 +74,7 @@
       "total_points": 1084,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 0
+      "yet_to_play": 11
     },
     {
       "rank": 7,
@@ -85,8 +85,8 @@
       "gw_points": 55,
       "total_points": 1062,
       "captain_name": "Haaland",
-      "chip": "",
-      "yet_to_play": 0
+      "chip": "FT",
+      "yet_to_play": 11
     },
     {
       "rank": 8,
@@ -98,7 +98,7 @@
       "total_points": 1061,
       "captain_name": "Haaland",
       "chip": "",
-      "yet_to_play": 0
+      "yet_to_play": 11
     },
     {
       "rank": 9,
@@ -108,13 +108,13 @@
       "team_id": 8272581,
       "gw_points": 73,
       "total_points": 936,
-      "captain_name": "Havertz",
+      "captain_name": "Wirtz",
       "chip": "",
-      "yet_to_play": 0
+      "yet_to_play": 11
     }
   ],
   "gw_summary": {
-    "gw": 18,
+    "gw": 19,
     "top_scorers": [
       {
         "team_name": "Isco FC",
@@ -143,23 +143,23 @@
       "diff": 1
     },
     "bench_king": {
-      "team_name": "Isco FC",
-      "manager_name": "Abdulkarim Alkholifey",
-      "bench_points": 17
+      "team_name": "Omar",
+      "manager_name": "Omar Alkholifey",
+      "bench_points": 0
     },
     "worst_captain": {
       "team_name": "Omar",
       "manager_name": "Omar Alkholifey",
       "captain_id": 411,
       "captain_name": "Haaland",
-      "captain_points": 2
+      "captain_points": 0
     },
     "best_differential_captain": {
-      "team_name": "man fc",
-      "manager_name": "Abdulkarim  SAY MY NAME",
-      "captain_id": 26,
-      "captain_name": "Havertz",
-      "captain_points": 5
+      "team_name": "Pushing's Team",
+      "manager_name": "Pushing First place",
+      "captain_id": 379,
+      "captain_name": "Isak",
+      "captain_points": 0
     }
   }
 }
