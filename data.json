@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 19,
-  "last_updated": "2027-01-02T16:30:34.966408+00:00",
+  "last_updated": "2027-01-02T16:35:23.291980+00:00",
   "players": [
     {
       "rank": 1,
@@ -46,8 +46,8 @@
       "team_name": "Pushing's Team",
       "manager_name": "Pushing First place",
       "team_id": 12546,
-      "gw_points": 53,
-      "total_points": 1153,
+      "gw_points": 54,
+      "total_points": 1154,
       "captain_name": "Isak",
       "chip": "FT",
       "yet_to_play": 10
@@ -70,8 +70,8 @@
       "team_name": "RIP WATKINS",
       "manager_name": "A A",
       "team_id": 6669538,
-      "gw_points": 62,
-      "total_points": 1124,
+      "gw_points": 63,
+      "total_points": 1125,
       "captain_name": "Haaland",
       "chip": "FT",
       "yet_to_play": 7
@@ -119,7 +119,7 @@
       {
         "team_name": "RIP WATKINS",
         "manager_name": "A A",
-        "points": 62
+        "points": 63
       },
       {
         "team_name": "soprano",
@@ -132,8 +132,8 @@
         "points": 54
       }
     ],
-    "average_score": 50.2,
-    "highest_score": 62,
+    "average_score": 50.4,
+    "highest_score": 63,
     "lowest_score": 31,
     "derby": {
       "team_a": "Doku the goat",
@@ -145,7 +145,7 @@
     "bench_king": {
       "team_name": "Doku the goat",
       "manager_name": "Doku Is the best winger",
-      "bench_points": 19
+      "bench_points": 20
     },
     "worst_captain": {
       "team_name": "Omar",
