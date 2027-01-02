@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 19,
-  "last_updated": "2027-01-02T13:55:19.384272+00:00",
+  "last_updated": "2027-01-02T14:00:52.766645+00:00",
   "players": [
     {
       "rank": 1,
@@ -46,8 +46,8 @@
       "team_name": "Sultan",
       "manager_name": "Sultan Adel",
       "team_id": 8036192,
-      "gw_points": 28,
-      "total_points": 1112,
+      "gw_points": 27,
+      "total_points": 1111,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 10
@@ -119,7 +119,7 @@
       {
         "team_name": "Sultan",
         "manager_name": "Sultan Adel",
-        "points": 28
+        "points": 27
       },
       {
         "team_name": "man fc",
@@ -132,8 +132,8 @@
         "points": 23
       }
     ],
-    "average_score": 15.4,
-    "highest_score": 28,
+    "average_score": 15.3,
+    "highest_score": 27,
     "lowest_score": 7,
     "derby": {
       "team_a": "RIP WATKINS",
