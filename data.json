@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 19,
-  "last_updated": "2027-01-02T13:15:26.037972+00:00",
+  "last_updated": "2027-01-02T13:20:26.837391+00:00",
   "players": [
     {
       "rank": 1,
@@ -58,8 +58,8 @@
       "team_name": "Sultan",
       "manager_name": "Sultan Adel",
       "team_id": 8036192,
-      "gw_points": 16,
-      "total_points": 1100,
+      "gw_points": 17,
+      "total_points": 1101,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 10
@@ -106,8 +106,8 @@
       "team_name": "man fc",
       "manager_name": "Abdulkarim  SAY MY NAME",
       "team_id": 8272581,
-      "gw_points": 25,
-      "total_points": 953,
+      "gw_points": 26,
+      "total_points": 954,
       "captain_name": "Wirtz",
       "chip": "",
       "yet_to_play": 10
@@ -117,23 +117,23 @@
     "gw": 19,
     "top_scorers": [
       {
+        "team_name": "man fc",
+        "manager_name": "Abdulkarim  SAY MY NAME",
+        "points": 26
+      },
+      {
         "team_name": "Omar",
         "manager_name": "Omar Alkholifey",
         "points": 25
       },
       {
-        "team_name": "man fc",
-        "manager_name": "Abdulkarim  SAY MY NAME",
-        "points": 25
-      },
-      {
         "team_name": "Sultan",
         "manager_name": "Sultan Adel",
-        "points": 16
+        "points": 17
       }
     ],
-    "average_score": 15.8,
-    "highest_score": 25,
+    "average_score": 16.0,
+    "highest_score": 26,
     "lowest_score": 10,
     "derby": {
       "team_a": "soprano",
@@ -145,7 +145,7 @@
     "bench_king": {
       "team_name": "Isco FC",
       "manager_name": "Abdulkarim Alkholifey",
-      "bench_points": 5
+      "bench_points": 6
     },
     "worst_captain": {
       "team_name": "Omar",
