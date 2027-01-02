@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 19,
-  "last_updated": "2027-01-02T16:35:23.291980+00:00",
+  "last_updated": "2027-01-02T16:40:26.043716+00:00",
   "players": [
     {
       "rank": 1,
@@ -22,8 +22,8 @@
       "team_name": "Isco FC",
       "manager_name": "Abdulkarim Alkholifey",
       "team_id": 379699,
-      "gw_points": 49,
-      "total_points": 1188,
+      "gw_points": 53,
+      "total_points": 1192,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 7
@@ -34,8 +34,8 @@
       "team_name": "Eyad",
       "manager_name": "eyad Fares",
       "team_id": 7300406,
-      "gw_points": 54,
-      "total_points": 1174,
+      "gw_points": 58,
+      "total_points": 1178,
       "captain_name": "Haaland",
       "chip": "FT",
       "yet_to_play": 9
@@ -46,8 +46,8 @@
       "team_name": "Pushing's Team",
       "manager_name": "Pushing First place",
       "team_id": 12546,
-      "gw_points": 54,
-      "total_points": 1154,
+      "gw_points": 58,
+      "total_points": 1158,
       "captain_name": "Isak",
       "chip": "FT",
       "yet_to_play": 10
@@ -70,14 +70,26 @@
       "team_name": "RIP WATKINS",
       "manager_name": "A A",
       "team_id": 6669538,
-      "gw_points": 63,
-      "total_points": 1125,
+      "gw_points": 65,
+      "total_points": 1127,
       "captain_name": "Haaland",
       "chip": "FT",
       "yet_to_play": 7
     },
     {
       "rank": 7,
+      "last_rank": 8,
+      "team_name": "soprano",
+      "manager_name": "Hamad F",
+      "team_id": 5655741,
+      "gw_points": 60,
+      "total_points": 1121,
+      "captain_name": "Haaland",
+      "chip": "",
+      "yet_to_play": 7
+    },
+    {
+      "rank": 8,
       "last_rank": 5,
       "team_name": "Doku the goat",
       "manager_name": "Doku Is the best winger",
@@ -87,18 +99,6 @@
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 9
-    },
-    {
-      "rank": 8,
-      "last_rank": 8,
-      "team_name": "soprano",
-      "manager_name": "Hamad F",
-      "team_id": 5655741,
-      "gw_points": 56,
-      "total_points": 1117,
-      "captain_name": "Haaland",
-      "chip": "",
-      "yet_to_play": 7
     },
     {
       "rank": 9,
@@ -119,27 +119,27 @@
       {
         "team_name": "RIP WATKINS",
         "manager_name": "A A",
-        "points": 63
+        "points": 65
       },
       {
         "team_name": "soprano",
         "manager_name": "Hamad F",
-        "points": 56
+        "points": 60
       },
       {
         "team_name": "Eyad",
         "manager_name": "eyad Fares",
-        "points": 54
+        "points": 58
       }
     ],
-    "average_score": 50.4,
-    "highest_score": 63,
+    "average_score": 52.4,
+    "highest_score": 65,
     "lowest_score": 31,
     "derby": {
-      "team_a": "Doku the goat",
-      "team_b": "soprano",
-      "score_a": 1117,
-      "score_b": 1117,
+      "team_a": "Sultan",
+      "team_b": "RIP WATKINS",
+      "score_a": 1127,
+      "score_b": 1127,
       "diff": 0
     },
     "bench_king": {
