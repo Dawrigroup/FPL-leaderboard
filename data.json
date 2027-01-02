@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 19,
-  "last_updated": "2027-01-02T14:15:27.395403+00:00",
+  "last_updated": "2027-01-02T14:20:26.926194+00:00",
   "players": [
     {
       "rank": 1,
@@ -34,8 +34,8 @@
       "team_name": "Eyad",
       "manager_name": "eyad Fares",
       "team_id": 7300406,
-      "gw_points": 12,
-      "total_points": 1132,
+      "gw_points": 14,
+      "total_points": 1134,
       "captain_name": "Haaland",
       "chip": "FT",
       "yet_to_play": 10
@@ -46,8 +46,8 @@
       "team_name": "Sultan",
       "manager_name": "Sultan Adel",
       "team_id": 8036192,
-      "gw_points": 34,
-      "total_points": 1118,
+      "gw_points": 30,
+      "total_points": 1114,
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 10
@@ -58,8 +58,8 @@
       "team_name": "Pushing's Team",
       "manager_name": "Pushing First place",
       "team_id": 12546,
-      "gw_points": 10,
-      "total_points": 1110,
+      "gw_points": 12,
+      "total_points": 1112,
       "captain_name": "Isak",
       "chip": "FT",
       "yet_to_play": 11
@@ -122,19 +122,19 @@
         "points": 35
       },
       {
-        "team_name": "Sultan",
-        "manager_name": "Sultan Adel",
-        "points": 34
-      },
-      {
         "team_name": "Omar",
         "manager_name": "Omar Alkholifey",
         "points": 33
+      },
+      {
+        "team_name": "Sultan",
+        "manager_name": "Sultan Adel",
+        "points": 30
       }
     ],
     "average_score": 23.4,
     "highest_score": 35,
-    "lowest_score": 10,
+    "lowest_score": 12,
     "derby": {
       "team_a": "RIP WATKINS",
       "team_b": "soprano",
