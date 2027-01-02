@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 19,
-  "last_updated": "2027-01-02T16:40:26.043716+00:00",
+  "last_updated": "2027-01-02T16:45:27.920816+00:00",
   "players": [
     {
       "rank": 1,
@@ -34,8 +34,8 @@
       "team_name": "Eyad",
       "manager_name": "eyad Fares",
       "team_id": 7300406,
-      "gw_points": 58,
-      "total_points": 1178,
+      "gw_points": 63,
+      "total_points": 1183,
       "captain_name": "Haaland",
       "chip": "FT",
       "yet_to_play": 9
@@ -54,6 +54,18 @@
     },
     {
       "rank": 5,
+      "last_rank": 7,
+      "team_name": "RIP WATKINS",
+      "manager_name": "A A",
+      "team_id": 6669538,
+      "gw_points": 70,
+      "total_points": 1132,
+      "captain_name": "Haaland",
+      "chip": "FT",
+      "yet_to_play": 7
+    },
+    {
+      "rank": 6,
       "last_rank": 6,
       "team_name": "Sultan",
       "manager_name": "Sultan Adel",
@@ -63,18 +75,6 @@
       "captain_name": "Haaland",
       "chip": "",
       "yet_to_play": 6
-    },
-    {
-      "rank": 6,
-      "last_rank": 7,
-      "team_name": "RIP WATKINS",
-      "manager_name": "A A",
-      "team_id": 6669538,
-      "gw_points": 65,
-      "total_points": 1127,
-      "captain_name": "Haaland",
-      "chip": "FT",
-      "yet_to_play": 7
     },
     {
       "rank": 7,
@@ -119,28 +119,28 @@
       {
         "team_name": "RIP WATKINS",
         "manager_name": "A A",
-        "points": 65
+        "points": 70
+      },
+      {
+        "team_name": "Eyad",
+        "manager_name": "eyad Fares",
+        "points": 63
       },
       {
         "team_name": "soprano",
         "manager_name": "Hamad F",
         "points": 60
-      },
-      {
-        "team_name": "Eyad",
-        "manager_name": "eyad Fares",
-        "points": 58
       }
     ],
-    "average_score": 52.4,
-    "highest_score": 65,
+    "average_score": 53.6,
+    "highest_score": 70,
     "lowest_score": 31,
     "derby": {
-      "team_a": "Sultan",
-      "team_b": "RIP WATKINS",
-      "score_a": 1127,
-      "score_b": 1127,
-      "diff": 0
+      "team_a": "Doku the goat",
+      "team_b": "soprano",
+      "score_a": 1117,
+      "score_b": 1121,
+      "diff": 4
     },
     "bench_king": {
       "team_name": "Doku the goat",
