@@ -2,7 +2,7 @@
   "league_id": 2908,
   "league_name": "دوري قروب 26/27",
   "current_gw": 19,
-  "last_updated": "2027-01-02T16:20:26.033598+00:00",
+  "last_updated": "2027-01-02T16:21:43.739879+00:00",
   "players": [
     {
       "rank": 1,
@@ -143,9 +143,9 @@
       "diff": 3
     },
     "bench_king": {
-      "team_name": "Sultan",
-      "manager_name": "Sultan Adel",
-      "bench_points": 16
+      "team_name": "Doku the goat",
+      "manager_name": "Doku Is the best winger",
+      "bench_points": 17
     },
     "worst_captain": {
       "team_name": "Omar",
